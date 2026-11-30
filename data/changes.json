@@ -1,5 +1,35 @@
 [
   {
+    "time": "2026-11-30T10:07:37.923Z",
+    "source": "huawei-bbs-community",
+    "product": "codearts-snap",
+    "url": "https://bbs.huaweicloud.com/",
+    "kind": "page-update",
+    "how": "reader",
+    "pageTitle": "",
+    "excerpt": "Title: 华为云社区_大数据社区_AI社区_云计算社区_开发者中心-华为云 URL Source: https://bbs.huaweicloud.com/ Published Time: Fri, 27 Nov 2026 01:41:21 GMT Markdown Content: * 中国站 中国站 * [简体中文](https:"
+  },
+  {
+    "time": "2026-11-30T10:08:53.350Z",
+    "source": "qoder-cn-pricing",
+    "product": "tongyi-lingma",
+    "url": "https://qoder.com.cn/pricing",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "研发编程助手",
+    "excerpt": "研发编程助手 产品 企业版 价格 生态 资源 活动 登录 下载 续费活动再升级，最高加赠 3000 Qwen Credits Qoder CN 价格方案 选择最适合你编码、构建与协作方式的 Qoder CN 订阅计划。 个人订阅 企业订阅 会员卡 使用会员卡 本卡可兑换 1 个月 Qoder CN 专业版 会员，包含 2000 Credi"
+  },
+  {
+    "time": "2026-11-30T10:11:37.478Z",
+    "source": "-",
+    "product": "-",
+    "url": "",
+    "kind": "crawl-report",
+    "how": "-",
+    "pageTitle": "核对 16 源 · 失败 5 · LLM 已配置",
+    "excerpt": "页面变更 2 处 · 触发提取 2 页 · 自动收录 0 条 · 移除 0 条 · 降级告警 0 个（无）"
+  },
+  {
     "time": "2026-11-29T21:29:13.689Z",
     "source": "modelscope-home",
     "product": "modelscope",
