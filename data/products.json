@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-01",
   "policy": "只监控国内计费版本（人民币/国内支付）。中国团队但仅提供海外计费的产品标记为 market=intl，收录展示但不算国内优惠，不做监控。",
   "products": [
     {
@@ -688,6 +688,16 @@
           "timeHint": "10.10-11.30",
           "source": "https://www.codebuddy.cn/pricing",
           "firstSeen": "2026-11-20",
+          "auto": "llm"
+        },
+        {
+          "title": "Buddy One VIP推广优惠",
+          "detail": "推广期连续包月/包年与旗舰版同价",
+          "window": "",
+          "endsAt": null,
+          "timeHint": "推广期",
+          "source": "https://www.codebuddy.cn/pricing",
+          "firstSeen": "2026-12-01",
           "auto": "llm"
         }
       ],
@@ -1533,6 +1543,27 @@
           "endsAt": null,
           "source": "https://xfyun.cn/doc/spark/CodingPlan.html",
           "firstSeen": "2026-10-01"
+        },
+        {
+          "title": "波谷系数优惠",
+          "detail": "夜间/周末/节假日额度多送约25%",
+          "window": "夜间22:00-08:00、周末、节假日",
+          "endsAt": null,
+          "timeHint": "2026年6月18日上线",
+          "source": "https://xfyun.cn/doc/spark/CodingPlan.html",
+          "firstSeen": "2026-12-01",
+          "auto": "llm"
+        },
+        {
+          "title": "速通版季度首月优惠",
+          "detail": "季度首月优惠价¥2697，原价¥2997/季",
+          "window": "新用户首月",
+          "endsAt": null,
+          "endsUnknown": true,
+          "timeHint": "限时首月优惠",
+          "source": "https://xfyun.cn/doc/spark/CodingPlan.html",
+          "firstSeen": "2026-12-01",
+          "auto": "llm"
         }
       ],
       "notes": "⚠️ 官网文档明确标注：无忧版（¥19/月）与专业版（¥39/月）**已下线**，当前在售仅高效版 ¥199/月与速通版 ¥999/月。第三方汇总站仍在流传 ¥19 / ¥39 的旧价，勿采信。模型按抵扣系数计费（GLM-5.2 系数 5、DeepSeek-V4-Pro 系数 5、Spark X2 系数 2 等）。好友邀请活动已于 2026-07-02 下线。"

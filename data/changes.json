@@ -1,5 +1,65 @@
 [
   {
+    "time": "2026-12-01T04:03:20.651Z",
+    "source": "minimax-token-plan",
+    "product": "minimax-token-plan",
+    "url": "https://platform.minimaxi.com/subscribe/token-plan",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "M Plan - MiniMax API 平台",
+    "excerpt": "M Plan - MiniMax API 平台 研究 语言模型 MiniMax M3.1 Flash MiniMax M3 多模态模型 MiniMax H3 MiniMax H3 Image MiniMax Speech 2.8 探索 H3 Family 近期研究 MiniMax Research：重新思考软件保护的新范式 一个起点，无限"
+  },
+  {
+    "time": "2026-12-01T04:04:07.850Z",
+    "source": "qoder-cn-pricing",
+    "product": "tongyi-lingma",
+    "url": "https://qoder.com.cn/pricing",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "研发编程助手",
+    "excerpt": "研发编程助手 产品 企业版 价格 生态 资源 活动 登录 下载 【限时特价】：专业版月付首购 29.9 元 Qoder CN 价格方案 选择最适合你编码、构建与协作方式的 Qoder CN 订阅计划。 个人订阅 企业订阅 会员卡 使用会员卡 本卡可兑换 1 个月 Qoder CN 专业版 会员，包含 2000 Credits，适用于 Qo"
+  },
+  {
+    "time": "2026-12-01T04:05:56.783Z",
+    "source": "modelscope-home",
+    "product": "modelscope",
+    "url": "https://modelscope.cn",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "首页 · 魔搭社区",
+    "excerpt": "首页 · 魔搭社区 首页 模型库 数据集 创空间 开发者实践 文档 社区 智能工坊 实验场 AIGC 专区 热门搜索 Qwen AMD minimax h3 krea2 IndexTTS2 api deepseek moss lora Qwen3.8 登录 / 注册 共享 · 共创 · 共进，构建持续创新的 AI 开源生态 加入社区 模型"
+  },
+  {
+    "time": "2026-12-01T04:12:46.229Z",
+    "source": "-",
+    "product": "-",
+    "url": "",
+    "kind": "crawl-report",
+    "how": "-",
+    "pageTitle": "核对 25 源 · 失败 5 · LLM 已配置",
+    "excerpt": "页面变更 3 处 · 触发提取 7 页 · 自动收录 3 条 · 移除 0 条 · 降级告警 0 个（无）"
+  },
+  {
+    "time": "2026-12-01T04:12:45.428Z",
+    "source": "xingchen-coding",
+    "product": "xingchen-coding",
+    "url": "https://xfyun.cn/doc/spark/CodingPlan.html",
+    "kind": "auto-promo",
+    "how": "llm",
+    "pageTitle": "自动收录 2 条新活动",
+    "excerpt": "波谷系数优惠 / 速通版季度首月优惠"
+  },
+  {
+    "time": "2026-12-01T04:09:40.091Z",
+    "source": "codebuddy-pricing",
+    "product": "codebuddy",
+    "url": "https://www.codebuddy.cn/pricing",
+    "kind": "auto-promo",
+    "how": "llm",
+    "pageTitle": "自动收录 1 条新活动",
+    "excerpt": "Buddy One VIP推广优惠"
+  },
+  {
     "time": "2026-11-30T10:07:37.923Z",
     "source": "huawei-bbs-community",
     "product": "codearts-snap",
