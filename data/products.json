@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "policy": "只监控国内计费版本（人民币/国内支付）。中国团队但仅提供海外计费的产品标记为 market=intl，收录展示但不算国内优惠，不做监控。",
   "products": [
     {
@@ -678,16 +678,6 @@
           "endsAt": null,
           "source": "https://www.codebuddy.cn/pricing",
           "firstSeen": "2026-09-27",
-          "auto": "llm"
-        },
-        {
-          "title": "积分包购买全面开放",
-          "detail": "200积分起，多档位按需选择，会员更享专属折扣",
-          "window": "",
-          "endsAt": "2026-11-30",
-          "timeHint": "10.10-11.30",
-          "source": "https://www.codebuddy.cn/pricing",
-          "firstSeen": "2026-11-20",
           "auto": "llm"
         },
         {
