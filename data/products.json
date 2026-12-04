@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-04",
   "policy": "只监控国内计费版本（人民币/国内支付）。中国团队但仅提供海外计费的产品标记为 market=intl，收录展示但不算国内优惠，不做监控。",
   "products": [
     {
@@ -863,6 +863,28 @@
           "endsUnknown": true,
           "source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
           "firstSeen": "2026-11-22",
+          "auto": "llm"
+        },
+        {
+          "title": "语音合成5折优惠",
+          "detail": "语音合成服务限时5折，刊例价3元，折扣价1.5元",
+          "window": "",
+          "endsAt": null,
+          "endsUnknown": true,
+          "timeHint": "限时折扣价（5折）",
+          "source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
+          "firstSeen": "2026-12-04",
+          "auto": "llm"
+        },
+        {
+          "title": "语音识别5折优惠",
+          "detail": "语音识别服务限时5折，刊例价0.78元，折扣价0.39元",
+          "window": "",
+          "endsAt": null,
+          "endsUnknown": true,
+          "timeHint": "限时折扣价（5折）",
+          "source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
+          "firstSeen": "2026-12-04",
           "auto": "llm"
         }
       ],
