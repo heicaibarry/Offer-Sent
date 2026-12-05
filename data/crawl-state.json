@@ -13,8 +13,8 @@
     "hash": "697ad4519c772e4da071d4c161110b802de5dbc7",
     "chars": 2961,
     "dealHash": "878bc9e4b9fb0bb5de7404ff2fa13df965bc066b",
-    "stuck": 15,
-    "lastChecked": "2026-12-04T21:34:49.144Z",
+    "stuck": 16,
+    "lastChecked": "2026-12-05T09:25:10.495Z",
     "lastChanged": "2026-11-25T10:02:50.976Z",
     "how": "browser"
   },
@@ -22,8 +22,8 @@
     "hash": "48060478098ac1d31492bdece37b932425037746",
     "chars": 2659,
     "dealHash": "42869a166c1b53173c87b3cd06d168cd7ebe5ad4",
-    "stuck": 0,
-    "lastChecked": "2026-12-04T21:35:04.121Z",
+    "stuck": 1,
+    "lastChecked": "2026-12-05T09:25:25.810Z",
     "lastChanged": "2026-12-04T21:35:04.121Z",
     "how": "browser"
   },
@@ -37,19 +37,19 @@
     "hash": "90fc57375182c0cae611e4d46c9dd3c00d33d88a",
     "chars": 1231,
     "dealHash": "1cf722db7352a9355d5abfe99e434e760266a5b1",
-    "stuck": 19,
-    "lastChecked": "2026-12-04T21:35:45.575Z",
+    "stuck": 20,
+    "lastChecked": "2026-12-05T09:26:07.790Z",
     "lastChanged": "2026-11-23T09:23:42.681Z",
     "how": "browser"
   },
   "dumate-home": {
-    "hash": "f122e7890b09bc2562ef0ed8d2ff0d7418725477",
+    "hash": "c4ef9adb9b3c3fb19c2065d04d7d3bac3762ba6e",
     "chars": 2124,
-    "dealHash": "9ee6ddece0888b1abdc2e04959d9ff92276f9ae8",
-    "stuck": 1,
-    "lastChecked": "2026-12-04T21:36:27.510Z",
-    "lastChanged": "2026-12-04T08:23:31.057Z",
-    "how": "browser"
+    "dealHash": "6a2937c60d09f2dbd4e994dc232415487b4ed046",
+    "stuck": 0,
+    "lastChecked": "2026-12-05T09:26:22.261Z",
+    "lastChanged": "2026-12-05T09:26:22.261Z",
+    "how": "fetch"
   },
   "codebuddy-pricing": {
     "hash": "9b2e80f06d9b2486fa8db9a55c8f6baaa10ca86e",
@@ -150,8 +150,8 @@
     "hash": "3a1eb3d048695a8d8bbc8f928fc49cdaef2b9375",
     "chars": 3627,
     "dealHash": "42c3dcc075f7533f62e311c8568d62175e6f46c5",
-    "stuck": 2,
-    "lastChecked": "2026-12-04T21:33:22.218Z",
+    "stuck": 3,
+    "lastChecked": "2026-12-05T09:23:56.272Z",
     "lastChanged": "2026-12-03T09:16:13.514Z",
     "how": "browser"
   },
