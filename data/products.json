@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-06",
   "policy": "只监控国内计费版本（人民币/国内支付）。中国团队但仅提供海外计费的产品标记为 market=intl，收录展示但不算国内优惠，不做监控。",
   "products": [
     {
@@ -305,6 +305,36 @@
           "endsAt": null,
           "source": "https://platform.minimaxi.com/subscribe/token-plan",
           "firstSeen": "2026-09-14"
+        },
+        {
+          "title": "闲时优惠",
+          "detail": "使用语言模型享闲时0.5×消耗",
+          "window": "",
+          "endsAt": null,
+          "timeHint": "闲时 0.5× 消耗",
+          "source": "https://platform.minimaxi.com/subscribe/token-plan",
+          "firstSeen": "2026-12-06",
+          "auto": "llm"
+        },
+        {
+          "title": "连续包月优惠",
+          "detail": "连续包月立省2月",
+          "window": "",
+          "endsAt": null,
+          "timeHint": "立省2月",
+          "source": "https://platform.minimaxi.com/subscribe/token-plan",
+          "firstSeen": "2026-12-06",
+          "auto": "llm"
+        },
+        {
+          "title": "兑换码权益",
+          "detail": "使用兑换码领取权益",
+          "window": "",
+          "endsAt": null,
+          "timeHint": "使用兑换码领取权益",
+          "source": "https://platform.minimaxi.com/subscribe/token-plan",
+          "firstSeen": "2026-12-06",
+          "auto": "llm"
         }
       ],
       "notes": "历史活动：Coding Plan 时期首月 ¥9.9（已结束）。套餐内额度不结转。"
