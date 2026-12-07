@@ -1,5 +1,35 @@
 [
   {
+    "time": "2026-12-07T10:08:12.697Z",
+    "source": "minimax-token-plan",
+    "product": "minimax-token-plan",
+    "url": "https://platform.minimaxi.com/subscribe/token-plan",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "M Plan - MiniMax API 平台",
+    "excerpt": "M Plan - MiniMax API 平台 研究 语言模型 MiniMax M4 MiniMax M3.1 Flash MiniMax M3 多模态模型 MiniMax H3 MiniMax H3 Image MiniMax Speech 2.8 探索 H3 Family 近期研究 MiniMax Research: Finance"
+  },
+  {
+    "time": "2026-12-07T10:10:57.454Z",
+    "source": "modelscope-home",
+    "product": "modelscope",
+    "url": "https://modelscope.cn",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "首页 · 魔搭社区",
+    "excerpt": "首页 · 魔搭社区 首页 模型库 数据集 创空间 开发者实践 文档 社区 智能工坊 实验场 AIGC 专区 热门搜索 Qwen4 qwen Qwen4-35B-A3B krea2 minimax h3 Notebook IndexTTS2 API Amd moss 登录 / 注册 共享 · 共创 · 共进，构建持续创新的 AI 开源生态"
+  },
+  {
+    "time": "2026-12-07T10:18:07.941Z",
+    "source": "-",
+    "product": "-",
+    "url": "",
+    "kind": "crawl-report",
+    "how": "-",
+    "pageTitle": "核对 25 源 · 失败 5 · LLM 已配置",
+    "excerpt": "页面变更 2 处 · 触发提取 5 页 · 自动收录 0 条 · 移除 0 条 · 降级告警 0 个（无）"
+  },
+  {
     "time": "2026-12-06T21:26:47.195Z",
     "source": "huawei-bbs-community",
     "product": "codearts-snap",
