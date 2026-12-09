@@ -13,8 +13,8 @@
     "hash": "4f5418711680fad25ee5a38ee1dbbd57f5eae5a0",
     "chars": 2970,
     "dealHash": "ffafb90f77c752e5313d8ab204ce8f3f4c01b556",
-    "stuck": 1,
-    "lastChecked": "2026-12-08T19:42:17.039Z",
+    "stuck": 2,
+    "lastChecked": "2026-12-09T13:06:24.425Z",
     "lastChanged": "2026-12-08T03:07:51.656Z",
     "how": "browser"
   },
@@ -22,8 +22,8 @@
     "hash": "22c7f483fe634f500b0a76b432708f7f535bcbce",
     "chars": 2688,
     "dealHash": "c6ef520b481862ea3587cfb3103bd8d1aa72d0a2",
-    "stuck": 0,
-    "lastChecked": "2026-12-08T19:42:31.691Z",
+    "stuck": 1,
+    "lastChecked": "2026-12-09T13:06:40.486Z",
     "lastChanged": "2026-12-08T19:42:31.691Z",
     "how": "browser"
   },
@@ -34,30 +34,30 @@
     "how": "browser"
   },
   "kimi-coding": {
-    "hash": "90fc57375182c0cae611e4d46c9dd3c00d33d88a",
-    "chars": 1231,
+    "hash": "30bec1b27afc7556ae2f8925adc685dabbb0c490",
+    "chars": 1235,
     "dealHash": "1cf722db7352a9355d5abfe99e434e760266a5b1",
-    "stuck": 26,
-    "lastChecked": "2026-12-08T19:42:42.666Z",
-    "lastChanged": "2026-11-23T09:23:42.681Z",
+    "stuck": 0,
+    "lastChecked": "2026-12-09T13:06:53.249Z",
+    "lastChanged": "2026-12-09T13:06:53.249Z",
     "how": "browser"
   },
   "dumate-home": {
     "hash": "c4ef9adb9b3c3fb19c2065d04d7d3bac3762ba6e",
     "chars": 2124,
     "dealHash": "6a2937c60d09f2dbd4e994dc232415487b4ed046",
-    "stuck": 0,
-    "lastChecked": "2026-12-08T19:42:56.362Z",
+    "stuck": 1,
+    "lastChecked": "2026-12-09T13:07:05.962Z",
     "lastChanged": "2026-12-08T19:42:56.362Z",
     "how": "fetch"
   },
   "codebuddy-pricing": {
-    "hash": "9b2e80f06d9b2486fa8db9a55c8f6baaa10ca86e",
-    "chars": 3070,
-    "dealHash": "abe9a28a66c45d43481602df3610fe10d0aa347d",
+    "hash": "560da4cf40a0e6a412087ca142da9aabf122a44b",
+    "chars": 3082,
+    "dealHash": "0e281ba55780f43f0eae7c48116d6454ddcaf378",
     "stuck": 0,
-    "lastChecked": "2026-12-08T19:43:06.863Z",
-    "lastChanged": "2026-12-08T19:43:06.863Z",
+    "lastChecked": "2026-12-09T13:07:18.427Z",
+    "lastChanged": "2026-12-09T13:07:18.427Z",
     "how": "browser"
   },
   "lingma-home": {
@@ -150,8 +150,8 @@
     "hash": "3a1eb3d048695a8d8bbc8f928fc49cdaef2b9375",
     "chars": 3627,
     "dealHash": "42c3dcc075f7533f62e311c8568d62175e6f46c5",
-    "stuck": 9,
-    "lastChecked": "2026-12-08T19:40:16.031Z",
+    "stuck": 10,
+    "lastChecked": "2026-12-09T13:04:34.862Z",
     "lastChanged": "2026-12-03T09:16:13.514Z",
     "how": "browser"
   },
@@ -159,8 +159,8 @@
     "hash": "dcea58217560241a73744bbdbd6687b9ec6bdcb3",
     "chars": 3106,
     "dealHash": "bd99282c9015faa0a5cb1d5e11f25518cff46915",
-    "stuck": 9,
-    "lastChecked": "2026-12-08T19:43:57.494Z",
+    "stuck": 10,
+    "lastChecked": "2026-12-09T13:07:28.800Z",
     "lastChanged": "2026-12-01T04:04:07.850Z",
     "how": "browser"
   },
@@ -168,8 +168,8 @@
     "hash": "e4e8ee34122aef10fee50fafbf013c19620fd8d3",
     "chars": 3300,
     "dealHash": "421109e53b4f269f031b4c3740a152ecc7c66cf4",
-    "stuck": 7,
-    "lastChecked": "2026-12-08T19:40:31.741Z",
+    "stuck": 8,
+    "lastChecked": "2026-12-09T13:04:51.487Z",
     "lastChanged": "2026-12-03T09:16:28.098Z",
     "how": "browser"
   },
@@ -223,20 +223,20 @@
     "lastError": "内容过短（13 字符，疑似空页/需登录），已跳过，未写基线"
   },
   "huawei-bbs-community": {
-    "hash": "c3528450788b52d743ca5df3a36c1fab6c95fca8",
-    "chars": 5465,
-    "dealHash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "hash": "6e738147b00b5267f84f358af68dddb3f6d8109c",
+    "chars": 31055,
+    "dealHash": "3cfd60e11a6a003047aff4c7d32f2265229b2f25",
     "stuck": 0,
-    "lastChecked": "2026-12-08T19:42:03.906Z",
-    "lastChanged": "2026-12-08T19:42:03.906Z",
+    "lastChecked": "2026-12-09T13:06:10.673Z",
+    "lastChanged": "2026-12-09T13:06:10.673Z",
     "how": "reader"
   },
   "xiaomi-mimo": {
     "hash": "6987d748dd999a90865a55d26bca16362a661e29",
     "chars": 5750,
     "dealHash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-    "stuck": 23,
-    "lastChecked": "2026-12-08T19:46:03.035Z",
+    "stuck": 24,
+    "lastChecked": "2026-12-09T13:07:38.039Z",
     "lastChanged": "2026-11-20T03:16:36.567Z",
     "how": "browser"
   },
@@ -253,8 +253,8 @@
     "hash": "e741c144f72007f0113686cc69e4fd5da7cb4d75",
     "chars": 26078,
     "dealHash": "1d5fddb669d6cd68bbae82699d7bd2275c577db2",
-    "stuck": 2,
-    "lastChecked": "2026-12-08T19:46:32.980Z",
+    "stuck": 3,
+    "lastChecked": "2026-12-09T13:07:58.250Z",
     "lastChanged": "2026-12-07T10:11:38.029Z",
     "how": "reader"
   },

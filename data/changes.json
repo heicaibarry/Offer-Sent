@@ -1,5 +1,35 @@
 [
   {
+    "time": "2026-12-09T13:06:10.672Z",
+    "source": "huawei-bbs-community",
+    "product": "codearts-snap",
+    "url": "https://bbs.huaweicloud.com/",
+    "kind": "page-update",
+    "how": "reader",
+    "pageTitle": "",
+    "excerpt": "Title: 华为云社区_大数据社区_AI社区_云计算社区_开发者中心-华为云 URL Source: https://bbs.huaweicloud.com/ Published Time: Thu, 26 Nov 2026 12:25:17 GMT Markdown Content: * 中国站 中国站 * [简体中文](https:"
+  },
+  {
+    "time": "2026-12-09T13:06:53.249Z",
+    "source": "kimi-coding",
+    "product": "kimi-code",
+    "url": "https://www.kimi.com/coding",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "Kimi Code —— 搭载 Kimi K3.1 Pro 的 AI 编程 Agent，覆盖 CLI、VS Code 插件、桌面客户端等编程工具形态",
+    "excerpt": "Kimi Code —— 搭载 Kimi K3.1 Pro 的 AI 编程 Agent，覆盖 CLI、VS Code 插件、桌面客户端等编程工具形态 Kimi Code 会员权益 文档 控制台 登录 K3 将于 2026-12-18 20:00（UTC+8）从 Kimi Code Plan 下线，请提前切换模型 查看详情 Kimi Cod"
+  },
+  {
+    "time": "2026-12-09T13:09:59.259Z",
+    "source": "-",
+    "product": "-",
+    "url": "",
+    "kind": "crawl-report",
+    "how": "-",
+    "pageTitle": "核对 16 源 · 失败 5 · LLM 已配置",
+    "excerpt": "页面变更 2 处 · 触发提取 3 页 · 自动收录 0 条 · 移除 0 条 · 降级告警 0 个（无）"
+  },
+  {
     "time": "2026-12-08T19:42:31.691Z",
     "source": "minimax-token-plan",
     "product": "minimax-token-plan",
