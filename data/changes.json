@@ -1,5 +1,45 @@
 [
   {
+    "time": "2026-12-10T04:25:18.388Z",
+    "source": "qwen-code-docs",
+    "product": "qwen-code",
+    "url": "https://qwenlm.github.io/qwen-code-docs/",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "Qwen",
+    "excerpt": "Qwen Qwen 更多 简体中文 下载 使用 Qwen Qwen Code 面向复杂任务的开源 Harness 支持多种模型，连接工具与执行环境。 从理解代码到修改与验证，在终端和自动化流程中完成开发任务。 选择 Qwen Code 版本 Main 0.29.8 稳定版 日常开发，推荐使用 Preview 1.0 预览版 抢先体验新功能"
+  },
+  {
+    "time": "2026-12-10T04:26:45.293Z",
+    "source": "modelscope-home",
+    "product": "modelscope",
+    "url": "https://modelscope.cn",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "首页 · 魔搭社区",
+    "excerpt": "首页 · 魔搭社区 首页 模型库 数据集 创空间 开发者实践 文档 社区 智能工坊 实验场 AIGC 专区 热门搜索 Qwen4 Qwen4-35B-A3B qwen minimax h3 IndexTTS2 krea2 API DeepSeek tts minimax 登录 / 注册 共享 · 共创 · 共进，构建持续创新的 AI 开源"
+  },
+  {
+    "time": "2026-12-10T04:27:06.695Z",
+    "source": "bailian-token-plan",
+    "product": "bailian-token-plan",
+    "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
+    "kind": "page-update",
+    "how": "reader",
+    "pageTitle": "",
+    "excerpt": "Title: 个人版订阅与权益 URL Source: https://help.aliyun.com/zh/model-studio/token-plan-personal-overview Published Time: Mon, 07 Dec 2026 13:06:39 GMT Markdown Content: [](https:"
+  },
+  {
+    "time": "2026-12-10T04:31:20.671Z",
+    "source": "-",
+    "product": "-",
+    "url": "",
+    "kind": "crawl-report",
+    "how": "-",
+    "pageTitle": "核对 25 源 · 失败 5 · LLM 已配置",
+    "excerpt": "页面变更 3 处 · 触发提取 6 页 · 自动收录 0 条 · 移除 0 条 · 降级告警 0 个（无）"
+  },
+  {
     "time": "2026-12-09T13:06:10.672Z",
     "source": "huawei-bbs-community",
     "product": "codearts-snap",
