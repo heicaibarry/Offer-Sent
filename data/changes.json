@@ -1,5 +1,15 @@
 [
   {
+    "time": "2026-12-11T00:33:37.778Z",
+    "source": "-",
+    "product": "-",
+    "url": "",
+    "kind": "crawl-report",
+    "how": "-",
+    "pageTitle": "核对 16 源 · 失败 5 · LLM 已配置",
+    "excerpt": "页面变更 0 处 · 触发提取 2 页 · 自动收录 0 条 · 移除 0 条 · 降级告警 0 个（无）"
+  },
+  {
     "time": "2026-12-10T04:25:18.388Z",
     "source": "qwen-code-docs",
     "product": "qwen-code",
