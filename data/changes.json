@@ -1,5 +1,95 @@
 [
   {
+    "time": "2026-12-11T16:44:41.402Z",
+    "source": "trae-pricing",
+    "product": "trae",
+    "url": "https://www.trae.cn/pricing",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "定价 | TRAE - The Real AI Engineer",
+    "excerpt": "定价 | TRAE - The Real AI Engineer 双12限时优惠 立享 TRAE 会员权益 升级权益 → 产品 企业版 定价 文档 更新日志 社区 New 高校大赛 Hot 登录 下载中心 个人方案与定价 企业版选型与咨询， 前往火山引擎 ↗ 免费 Free ¥ 0 每月 500 积分 所有功能均可免费使用 支持 2 个云"
+  },
+  {
+    "time": "2026-12-11T16:44:51.682Z",
+    "source": "trae-events-fission",
+    "product": "trae",
+    "url": "https://www.trae.cn/events/code-fission",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "TRAE 邀请好友 | TRAE - The Real AI Engineer",
+    "excerpt": "TRAE 邀请好友 | TRAE - The Real AI Engineer 登录以邀请 邀好友体验 TRAE 最高得 3500 积分 + 2 张肯德基汉堡券 我在用 TRAE AI 编程工具，搞定各类任务，通过我的分享链接注册并登录桌面端，新用户可获得 2,000 积分！ 登录以邀请 登录后参与活动，邀请好友即可获得积分 新用户登录"
+  },
+  {
+    "time": "2026-12-11T16:45:05.017Z",
+    "source": "trae-work-offer",
+    "product": "trae",
+    "url": "https://www.trae.cn/events/offline-ads",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "TraeWork 免费 AI 办公 | TRAE - The Real AI Engineer",
+    "excerpt": "TraeWork 免费 AI 办公 | TRAE - The Real AI Engineer 下载 TraeWork 用 TraeWork 免费 AI 办公 新用户送 1500 积分 复杂任务，交给 TraeWork：从研究、分析到 PPT 与文档，对话即可完成整套工作交付 下载 TraeWork 桌面端 体验网页版 ↗ 1500 新用"
+  },
+  {
+    "time": "2026-12-11T16:45:15.387Z",
+    "source": "trae-student",
+    "product": "trae",
+    "url": "https://www.trae.cn/events/student-verification",
+    "kind": "page-update",
+    "how": "fetch",
+    "pageTitle": "TRAE 大学生专属福利 | TRAE - The Real AI Engineer",
+    "excerpt": "TRAE 大学生专属福利 | TRAE - The Real AI Engineer 下载 TRAE [ TRAE 大学生专属计划] TRAE 学生\u0000\u0000见面礼 ， 助你畅享 AI 编程 正在准备学生专属福利 正在确认账号和学生认证状态，请稍候。 大学生认证福利准备中 [大学生新用户好礼] 3500 积分 大学生专属积分福利 · 注册即享"
+  },
+  {
+    "time": "2026-12-11T16:46:13.224Z",
+    "source": "trae-work-gift",
+    "product": "trae",
+    "url": "https://www.trae.cn/trae-work-gift",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "TraeWork 桌面端专属加码礼 | TRAE - The Real AI Engineer",
+    "excerpt": "TraeWork 桌面端专属加码礼 | TRAE - The Real AI Engineer 活动规则 100%有礼 · 限时定邀 解锁专业办公生产力 TraeWork 桌面端专属加码礼 TraeWork 为你准备了一份桌面端专属加码礼。 立即查看，解锁属于你的权益！ 打开 TraeWork 领取 限客户端参与，活动链接转发无效 请升级"
+  },
+  {
+    "time": "2026-12-11T16:48:10.364Z",
+    "source": "qwen-code-docs",
+    "product": "qwen-code",
+    "url": "https://qwenlm.github.io/qwen-code-docs/",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "Qwen",
+    "excerpt": "Qwen Qwen 更多 简体中文 下载 使用 Qwen Qwen Code 面向复杂任务的开源 Harness 支持多种模型，连接工具与执行环境。 从理解代码到修改与验证，在终端和自动化流程中完成开发任务。 选择 Qwen Code 版本 Main 0.29.9 稳定版 日常开发，推荐使用 Preview 1.0 预览版 抢先体验新功能"
+  },
+  {
+    "time": "2026-12-11T16:49:35.192Z",
+    "source": "coze-home",
+    "product": "coze-space",
+    "url": "https://www.coze.cn",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "TRAE轻量版 - 字节跳动旗下职场AI伙伴TRAE轻量版与一站式AI开发平台TRAE编程轻量版 PPT数据分析小程序开发APP开发网页开发平面设计教学备课报告写作自媒体播客视频智能体工作流",
+    "excerpt": "TRAE轻量版 - 字节跳动旗下职场AI伙伴TRAE轻量版与一站式AI开发平台TRAE编程轻量版 PPT数据分析小程序开发APP开发网页开发平面设计教学备课报告写作自媒体播客视频智能体工作流 团队版 企业版 定价 下载TRAE轻量版 下载TRAE轻量版 从一句话开始 把想法做出来 扣子已更名为 TRAE轻量版。 在 TRAE轻量版里，Ag"
+  },
+  {
+    "time": "2026-12-11T16:50:54.367Z",
+    "source": "modelscope-home",
+    "product": "modelscope",
+    "url": "https://modelscope.cn",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "ModelScope 魔搭社区",
+    "excerpt": "ModelScope 魔搭社区 首页 模型库 数据集 创空间 开发者实践 社区 智能工坊 实验场 AIGC 专区 热门搜索 Qwen4 Qwen4-35B-A3B QWEN minimax h3 tts IndexTTS2 krea2 DeepSeek 语音识别 api 登录 / 注册 魔搭社区 - 拓展开源边界 打造开源AI底座，连接全"
+  },
+  {
+    "time": "2026-12-11T17:04:51.475Z",
+    "source": "-",
+    "product": "-",
+    "url": "",
+    "kind": "crawl-report",
+    "how": "-",
+    "pageTitle": "核对 25 源 · 失败 0 · LLM 已配置",
+    "excerpt": "页面变更 8 处 · 触发提取 13 页 · 自动收录 0 条 · 移除 0 条 · 降级告警 0 个（无）"
+  },
+  {
     "time": "2026-12-11T00:33:37.778Z",
     "source": "-",
     "product": "-",
