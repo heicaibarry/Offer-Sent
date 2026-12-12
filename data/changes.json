@@ -1,5 +1,25 @@
 [
   {
+    "time": "2026-12-12T15:45:47.337Z",
+    "source": "bigmodel-coding-plan",
+    "product": "glm-coding-plan",
+    "url": "https://bigmodel.cn/claude-code",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "智谱丨BigModel 平台",
+    "excerpt": "智谱丨BigModel 平台 控制台 新用户注册专享 免费Tokens资源包 0次 图像和视频资源包 登录 / 注册 GLM Coding Plan 你的全能搭档，搞定复杂工作与编码 告别多工具订阅，一个套餐，畅用多种 Agent 工具 ZCode 智谱清言 AutoClaw Claude Code Codex WorkBuddy Tra"
+  },
+  {
+    "time": "2026-12-12T15:52:20.297Z",
+    "source": "-",
+    "product": "-",
+    "url": "",
+    "kind": "crawl-report",
+    "how": "-",
+    "pageTitle": "核对 14 源 · 失败 3 · LLM 已配置",
+    "excerpt": "页面变更 1 处 · 触发提取 3 页 · 自动收录 0 条 · 移除 0 条 · 降级告警 0 个（无）"
+  },
+  {
     "time": "2026-12-11T16:44:41.402Z",
     "source": "trae-pricing",
     "product": "trae",
