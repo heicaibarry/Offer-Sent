@@ -1,5 +1,55 @@
 [
   {
+    "time": "2026-12-14T16:01:13.085Z",
+    "source": "dumate-home",
+    "product": "dumate",
+    "url": "https://www.dumate.cn/",
+    "kind": "page-update",
+    "how": "fetch",
+    "pageTitle": "百度搭子DuMate，强大的AI助手。你说需求，它来执行，跨应用、跨文件，复杂任务一句话搞定。让办公更高效",
+    "excerpt": "百度搭子DuMate，强大的AI助手。你说需求，它来执行，跨应用、跨文件，复杂任务一句话搞定。让办公更高效 个人版 企业版 定价 生态与合作 开发与使用 实践案例 免费下载 macOS (M系列芯片) Windows (win10及以上) Linux (Ubuntu) x86_64 (.deb) ARM64 (.deb) 统信 UOS /"
+  },
+  {
+    "time": "2026-12-14T16:01:42.017Z",
+    "source": "qwen-code-docs",
+    "product": "qwen-code",
+    "url": "https://qwenlm.github.io/qwen-code-docs/",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "Qwen",
+    "excerpt": "Qwen Qwen 更多 简体中文 下载 使用 Qwen Qwen Code 面向复杂任务的开源 Harness 支持多种模型，连接工具与执行环境。 从理解代码到修改与验证，在终端和自动化流程中完成开发任务。 选择 Qwen Code 版本 Main 0.30.0 稳定版 日常开发，推荐使用 Preview 1.0 预览版 抢先体验新功能"
+  },
+  {
+    "time": "2026-12-14T16:03:01.256Z",
+    "source": "coze-home",
+    "product": "coze-space",
+    "url": "https://www.coze.cn",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "TRAE轻量版 - 字节跳动旗下职场AI伙伴TRAE轻量版与一站式AI开发平台TRAE编程轻量版 PPT数据分析小程序开发APP开发网页开发平面设计教学备课报告写作自媒体播客视频智能体工作流",
+    "excerpt": "TRAE轻量版 - 字节跳动旗下职场AI伙伴TRAE轻量版与一站式AI开发平台TRAE编程轻量版 PPT数据分析小程序开发APP开发网页开发平面设计教学备课报告写作自媒体播客视频智能体工作流 团队版 企业版 定价 打开网页版 下载TRAE轻量版 下载TRAE轻量版 从一句话开始 把想法做出来 扣子已更名为 TRAE轻量版。 在 TRAE轻"
+  },
+  {
+    "time": "2026-12-14T16:03:27.399Z",
+    "source": "modelscope-home",
+    "product": "modelscope",
+    "url": "https://modelscope.cn",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "ModelScope 魔搭社区",
+    "excerpt": "ModelScope 魔搭社区 首页 模型库 数据集 创空间 开发者实践 社区 智能工坊 实验场 AIGC 专区 热门搜索 Qwen4-35B-A3B Qwen4 KREA2 deepseek IndexTTS2 minimax h3 qwen api Notebook MOSS 登录 / 注册 魔搭社区 - 拓展开源边界 打造开源AI底"
+  },
+  {
+    "time": "2026-12-14T16:05:31.243Z",
+    "source": "-",
+    "product": "-",
+    "url": "",
+    "kind": "crawl-report",
+    "how": "-",
+    "pageTitle": "核对 24 源 · 失败 6 · LLM 已配置",
+    "excerpt": "页面变更 4 处 · 触发提取 9 页 · 自动收录 0 条 · 移除 0 条 · 降级告警 0 个（无）"
+  },
+  {
     "time": "2026-12-13T14:44:05.103Z",
     "source": "qwen-code-docs",
     "product": "qwen-code",
