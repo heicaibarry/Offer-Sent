@@ -1,5 +1,25 @@
 [
   {
+    "time": "2026-12-16T21:57:17.566Z",
+    "source": "modelscope-home",
+    "product": "modelscope",
+    "url": "https://modelscope.cn",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "ModelScope 魔搭社区",
+    "excerpt": "ModelScope 魔搭社区 首页 模型库 数据集 创空间 开发者实践 社区 智能工坊 实验场 AIGC 专区 热门搜索 Qwen4-35B-A3B deepseek Qwen4 indextts2 Qwen Notebook minimax h3 krea2 api DeepSeek-V4.1-Flash-1214 登录 / 注册 魔"
+  },
+  {
+    "time": "2026-12-16T22:01:12.924Z",
+    "source": "-",
+    "product": "-",
+    "url": "",
+    "kind": "crawl-report",
+    "how": "-",
+    "pageTitle": "核对 19 源 · 失败 5 · LLM 已配置",
+    "excerpt": "页面变更 1 处 · 触发提取 4 页 · 自动收录 0 条 · 移除 0 条 · 降级告警 0 个（无）"
+  },
+  {
     "time": "2026-12-16T12:42:09.154Z",
     "source": "minimax-token-plan",
     "product": "minimax-token-plan",
