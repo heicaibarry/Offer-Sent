@@ -10,20 +10,20 @@
     "lastError": "内容过短（13 字符，疑似空页/需登录），已跳过，未写基线"
   },
   "workbuddy-pricing": {
-    "hash": "4f5418711680fad25ee5a38ee1dbbd57f5eae5a0",
-    "chars": 2970,
-    "dealHash": "ffafb90f77c752e5313d8ab204ce8f3f4c01b556",
-    "stuck": 6,
-    "lastChecked": "2026-12-17T07:31:22.699Z",
-    "lastChanged": "2026-12-12T15:47:02.644Z",
+    "hash": "f66e261904fca6e0f0ce0beb87cdb212d357af2b",
+    "chars": 3020,
+    "dealHash": "3ff922c5da36c30ee3284f12e54088fbd713ddce",
+    "stuck": 0,
+    "lastChecked": "2026-12-17T14:35:02.771Z",
+    "lastChanged": "2026-12-17T14:35:02.771Z",
     "how": "browser"
   },
   "minimax-token-plan": {
     "hash": "247c8c434421377044b5369c98cf1d0940d10ad9",
     "chars": 2798,
     "dealHash": "498d4c195230eb49e6fd66518c38df95c7fae4e9",
-    "stuck": 2,
-    "lastChecked": "2026-12-17T07:31:38.145Z",
+    "stuck": 3,
+    "lastChecked": "2026-12-17T14:35:15.706Z",
     "lastChanged": "2026-12-16T12:42:09.155Z",
     "how": "browser"
   },
@@ -37,8 +37,8 @@
     "hash": "30bec1b27afc7556ae2f8925adc685dabbb0c490",
     "chars": 1235,
     "dealHash": "1cf722db7352a9355d5abfe99e434e760266a5b1",
-    "stuck": 10,
-    "lastChecked": "2026-12-17T07:32:28.793Z",
+    "stuck": 11,
+    "lastChecked": "2026-12-17T14:35:26.955Z",
     "lastChanged": "2026-12-09T13:06:53.249Z",
     "how": "browser"
   },
@@ -46,8 +46,8 @@
     "hash": "e55ecc9c2598145adba2b198d8642dc4d9a9fa18",
     "chars": 3403,
     "dealHash": "0c272b09b0a4d2c3a82c9f40bc65650808387fad",
-    "stuck": 3,
-    "lastChecked": "2026-12-17T07:32:41.006Z",
+    "stuck": 4,
+    "lastChecked": "2026-12-17T14:35:41.231Z",
     "lastChanged": "2026-12-15T20:44:53.805Z",
     "how": "fetch"
   },
@@ -150,8 +150,8 @@
     "hash": "2c946b5d670b4a33ed515065e6df4d8640489d4b",
     "chars": 3587,
     "dealHash": "d0cb8d48c4565b6209eda28086a26db362e73697",
-    "stuck": 4,
-    "lastChecked": "2026-12-17T07:29:58.080Z",
+    "stuck": 5,
+    "lastChecked": "2026-12-17T14:33:49.603Z",
     "lastChanged": "2026-12-14T15:58:01.581Z",
     "how": "browser"
   },
@@ -257,7 +257,7 @@
     "lastChecked": "2026-12-16T12:44:18.893Z",
     "lastChanged": "2026-12-15T20:47:45.275Z",
     "how": "reader",
-    "lastError": "The operation was aborted due to timeout"
+    "lastError": "fetch failed"
   },
   "xingchen-coding": {
     "hash": "4ff258ebb7eafbb9d2666ef1d94a5b1389fd16a3",
