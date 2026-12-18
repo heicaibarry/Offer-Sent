@@ -1,5 +1,45 @@
 [
   {
+    "time": "2026-12-18T06:56:10.011Z",
+    "source": "codebuddy-pricing",
+    "product": "codebuddy",
+    "url": "https://www.codebuddy.cn/pricing",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "免费腾讯云代码助手_腾讯云代码助手价格 - 腾讯云代码助手",
+    "excerpt": "免费腾讯云代码助手_腾讯云代码助手价格 - 腾讯云代码助手 腾讯云 Codebuddy 全平台品牌升级为 WorkBuddy Code W o r k B u d d y C o d e IDE AI 原生 IDE 插件 VS Code / JetBrains 插件 CLI 命令行工具 NPC AI 智能体角色 Agents Beta A"
+  },
+  {
+    "time": "2026-12-18T06:56:29.313Z",
+    "source": "qwen-code-docs",
+    "product": "qwen-code",
+    "url": "https://qwenlm.github.io/qwen-code-docs/",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "Qwen",
+    "excerpt": "Qwen Qwen 更多 简体中文 下载 使用 Qwen Qwen Code 面向复杂任务的开源 Harness 支持多种模型，连接工具与执行环境。 从理解代码到修改与验证，在终端和自动化流程中完成开发任务。 选择 Qwen Code 版本 Main 0.30.6 稳定版 日常开发，推荐使用 Preview 1.0 预览版 抢先体验新功能"
+  },
+  {
+    "time": "2026-12-18T06:58:20.922Z",
+    "source": "modelscope-home",
+    "product": "modelscope",
+    "url": "https://modelscope.cn",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "ModelScope 魔搭社区",
+    "excerpt": "ModelScope 魔搭社区 首页 模型库 数据集 创空间 开发者实践 社区 智能工坊 实验场 AIGC 专区 热门搜索 Qwen4-35B-A3B deepseek Qwen4 Qwen Notebook indextts2 minimax h3 krea2 API DeepSeek-V4.1-Flash-1214 登录 / 注册 魔"
+  },
+  {
+    "time": "2026-12-18T07:06:03.239Z",
+    "source": "-",
+    "product": "-",
+    "url": "",
+    "kind": "crawl-report",
+    "how": "-",
+    "pageTitle": "核对 24 源 · 失败 6 · LLM 已配置",
+    "excerpt": "页面变更 3 处 · 触发提取 7 页 · 自动收录 0 条 · 移除 0 条 · 降级告警 0 个（无）"
+  },
+  {
     "time": "2026-12-17T14:35:58.059Z",
     "source": "-",
     "product": "-",

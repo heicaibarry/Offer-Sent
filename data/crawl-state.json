@@ -13,8 +13,8 @@
     "hash": "f66e261904fca6e0f0ce0beb87cdb212d357af2b",
     "chars": 3020,
     "dealHash": "3ff922c5da36c30ee3284f12e54088fbd713ddce",
-    "stuck": 0,
-    "lastChecked": "2026-12-17T14:35:02.771Z",
+    "stuck": 1,
+    "lastChecked": "2026-12-18T06:55:17.563Z",
     "lastChanged": "2026-12-17T14:35:02.771Z",
     "how": "browser"
   },
@@ -22,8 +22,8 @@
     "hash": "247c8c434421377044b5369c98cf1d0940d10ad9",
     "chars": 2798,
     "dealHash": "498d4c195230eb49e6fd66518c38df95c7fae4e9",
-    "stuck": 3,
-    "lastChecked": "2026-12-17T14:35:15.706Z",
+    "stuck": 4,
+    "lastChecked": "2026-12-18T06:55:31.784Z",
     "lastChanged": "2026-12-16T12:42:09.155Z",
     "how": "browser"
   },
@@ -37,27 +37,27 @@
     "hash": "30bec1b27afc7556ae2f8925adc685dabbb0c490",
     "chars": 1235,
     "dealHash": "1cf722db7352a9355d5abfe99e434e760266a5b1",
-    "stuck": 11,
-    "lastChecked": "2026-12-17T14:35:26.955Z",
+    "stuck": 12,
+    "lastChecked": "2026-12-18T06:55:42.757Z",
     "lastChanged": "2026-12-09T13:06:53.249Z",
     "how": "browser"
   },
   "dumate-home": {
-    "hash": "e55ecc9c2598145adba2b198d8642dc4d9a9fa18",
-    "chars": 3403,
-    "dealHash": "0c272b09b0a4d2c3a82c9f40bc65650808387fad",
-    "stuck": 4,
-    "lastChecked": "2026-12-17T14:35:41.231Z",
-    "lastChanged": "2026-12-15T20:44:53.805Z",
-    "how": "fetch"
+    "hash": "a4536b4091f9c4ba1bc32b1903fb718e438c3a8d",
+    "chars": 3406,
+    "dealHash": "8a6c9af1871b49bf7c8f8721f985c57aa3bb9d26",
+    "stuck": 0,
+    "lastChecked": "2026-12-18T06:55:55.442Z",
+    "lastChanged": "2026-12-18T06:55:55.442Z",
+    "how": "browser"
   },
   "codebuddy-pricing": {
-    "hash": "9b2e80f06d9b2486fa8db9a55c8f6baaa10ca86e",
-    "chars": 3070,
-    "dealHash": "abe9a28a66c45d43481602df3610fe10d0aa347d",
-    "stuck": 2,
-    "lastChecked": "2026-12-17T07:32:50.435Z",
-    "lastChanged": "2026-12-15T20:45:04.234Z",
+    "hash": "bcd335bbf32dedb54b1236389ad2e2432e2eb237",
+    "chars": 3196,
+    "dealHash": "979f8bd15e10a8b76a23b9cfa5a212013f88cdaa",
+    "stuck": 0,
+    "lastChecked": "2026-12-18T06:56:10.012Z",
+    "lastChanged": "2026-12-18T06:56:10.012Z",
     "how": "browser"
   },
   "lingma-home": {
@@ -67,38 +67,38 @@
     "how": "fetch"
   },
   "qwen-code-docs": {
-    "hash": "ef9e64ebc9099df3e4103a326d00f9d62382071f",
+    "hash": "a0f1a12a8cf494df61017fbf958d50ae1f9544f9",
     "chars": 2161,
     "dealHash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-    "stuck": 1,
-    "lastChecked": "2026-12-16T21:54:57.190Z",
-    "lastChanged": "2026-12-15T20:45:24.046Z",
+    "stuck": 0,
+    "lastChecked": "2026-12-18T06:56:29.313Z",
+    "lastChanged": "2026-12-18T06:56:29.313Z",
     "how": "browser"
   },
   "comate-home": {
     "hash": "c9e949e045edaf927e1f6124940f33fb7e5e9215",
     "chars": 2753,
     "dealHash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-    "stuck": 25,
-    "lastChecked": "2026-12-16T21:55:37.561Z",
+    "stuck": 26,
+    "lastChecked": "2026-12-18T06:56:49.065Z",
     "lastChanged": "2026-10-02T14:02:03.505Z",
     "how": "browser"
   },
   "deepseek-pricing": {
-    "hash": "a16077ad7bd9b255d5a1f00ead529ada4ea0f0c2",
+    "hash": "d62bc31870b489e2925084b5e93ca963a76ae12c",
     "chars": 3657,
     "dealHash": "009a82671594202ebc8a58d3a29d49e22eeae2ea",
     "stuck": 0,
-    "lastChecked": "2026-12-16T21:55:41.927Z",
-    "lastChanged": "2026-12-16T21:55:41.927Z",
+    "lastChecked": "2026-12-18T06:57:03.993Z",
+    "lastChanged": "2026-12-18T06:57:03.993Z",
     "how": "reader"
   },
   "coze-home": {
     "hash": "9881a850b591def8918bdda728dd34723cdefa43",
     "chars": 628,
     "dealHash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-    "stuck": 1,
-    "lastChecked": "2026-12-16T21:56:31.926Z",
+    "stuck": 2,
+    "lastChecked": "2026-12-18T06:57:53.538Z",
     "lastChanged": "2026-12-15T20:46:34.334Z",
     "how": "browser"
   },
@@ -132,26 +132,26 @@
     "hash": "4bb6df61ce32f07e9399381a659bab3ae2bf4b0b",
     "chars": 5536,
     "dealHash": "e8743a1d7d0c0e3448ade34e02fb25fd2aa8dae9",
-    "stuck": 0,
-    "lastChecked": "2026-12-16T21:57:03.221Z",
+    "stuck": 1,
+    "lastChecked": "2026-12-18T06:58:06.164Z",
     "lastChanged": "2026-12-16T21:57:03.221Z",
     "how": "browser"
   },
   "modelscope-home": {
-    "hash": "9bb16e1184e5f55640b5e39ba6a7b0fa7e05ec01",
-    "chars": 3769,
+    "hash": "14c73f4a6d5014461662905e12c0afad6ebf44ca",
+    "chars": 3539,
     "dealHash": "4e0b4785d63bb97f1d247e23b7ae480d1bdf27fc",
     "stuck": 0,
-    "lastChecked": "2026-12-16T21:57:17.566Z",
-    "lastChanged": "2026-12-16T21:57:17.566Z",
+    "lastChecked": "2026-12-18T06:58:20.922Z",
+    "lastChanged": "2026-12-18T06:58:20.922Z",
     "how": "browser"
   },
   "bigmodel-coding-plan": {
     "hash": "2c946b5d670b4a33ed515065e6df4d8640489d4b",
     "chars": 3587,
     "dealHash": "d0cb8d48c4565b6209eda28086a26db362e73697",
-    "stuck": 5,
-    "lastChecked": "2026-12-17T14:33:49.603Z",
+    "stuck": 6,
+    "lastChecked": "2026-12-18T06:53:17.299Z",
     "lastChanged": "2026-12-14T15:58:01.581Z",
     "how": "browser"
   },
@@ -159,8 +159,8 @@
     "hash": "40389678fb95dc37e870b470f80d76b5c10485bc",
     "chars": 3184,
     "dealHash": "bd99282c9015faa0a5cb1d5e11f25518cff46915",
-    "stuck": 3,
-    "lastChecked": "2026-12-17T07:32:59.496Z",
+    "stuck": 4,
+    "lastChecked": "2026-12-18T06:56:20.369Z",
     "lastChanged": "2026-12-14T16:01:34.229Z",
     "how": "browser"
   },
@@ -168,18 +168,18 @@
     "hash": "e4e8ee34122aef10fee50fafbf013c19620fd8d3",
     "chars": 3300,
     "dealHash": "421109e53b4f269f031b4c3740a152ecc7c66cf4",
-    "stuck": 17,
-    "lastChecked": "2026-12-17T07:30:11.425Z",
+    "stuck": 18,
+    "lastChecked": "2026-12-18T06:53:31.767Z",
     "lastChanged": "2026-12-03T09:16:28.098Z",
     "how": "browser"
   },
   "huawei-codearts-offers": {
-    "hash": "85b4bb73cbc673806acac57e8dcd84d0a2cdf530",
-    "chars": 14691,
-    "dealHash": "b4ff5b12cae78a9042d5a470c7942763e1056b8f",
+    "hash": "065b5065f689ec53891322d35cc95f8eeb9bb66c",
+    "chars": 13270,
+    "dealHash": "9fe64f30264061518d913fabf82c631ec7d74c10",
     "stuck": 0,
-    "lastChecked": "2026-12-16T21:52:56.788Z",
-    "lastChanged": "2026-12-16T21:52:56.788Z",
+    "lastChecked": "2026-12-18T06:53:47.467Z",
+    "lastChanged": "2026-12-18T06:53:47.467Z",
     "how": "reader"
   },
   "trae-events-fission": {
@@ -223,30 +223,30 @@
     "lastError": "内容过短（13 字符，疑似空页/需登录），已跳过，未写基线"
   },
   "huawei-bbs-community": {
-    "hash": "9134026e6209888b65ee43f3cd11a0fc4cc64ed7",
-    "chars": 2971,
-    "dealHash": "ac644c1d60746fa622e9e04128e66e9289f114aa",
+    "hash": "acfb0d3b0ea4da803df1d3dbf7ffe486fef2d3a9",
+    "chars": 31902,
+    "dealHash": "5364ce6f63ecce17fda367eb067fd710cdf012b2",
     "stuck": 0,
-    "lastChecked": "2026-12-17T07:31:10.462Z",
-    "lastChanged": "2026-12-17T07:31:10.462Z",
-    "how": "fetch"
+    "lastChecked": "2026-12-18T06:55:05.318Z",
+    "lastChanged": "2026-12-18T06:55:05.318Z",
+    "how": "reader"
   },
   "xiaomi-mimo": {
     "hash": "6987d748dd999a90865a55d26bca16362a661e29",
     "chars": 5750,
     "dealHash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-    "stuck": 33,
-    "lastChecked": "2026-12-17T07:33:09.306Z",
+    "stuck": 34,
+    "lastChecked": "2026-12-18T06:58:31.260Z",
     "lastChanged": "2026-11-20T03:16:36.567Z",
     "how": "browser"
   },
   "bailian-token-plan": {
-    "hash": "06bcab5771ebcf70f01555b40538c03f59ad2ac4",
-    "chars": 56677,
-    "dealHash": "de53a8a644647607f2ce34a7069fc234940d32af",
+    "hash": "30e0578da14a67030bc8a20f71f66ca936f58cdb",
+    "chars": 56782,
+    "dealHash": "64b22377db4b85183796223454f1d5521ade0bb4",
     "stuck": 0,
-    "lastChecked": "2026-12-16T21:57:32.573Z",
-    "lastChanged": "2026-12-16T21:57:32.573Z",
+    "lastChecked": "2026-12-18T06:58:42.524Z",
+    "lastChanged": "2026-12-18T06:58:42.524Z",
     "how": "reader"
   },
   "volcengine-agent-plan": {
@@ -257,14 +257,14 @@
     "lastChecked": "2026-12-16T12:44:18.893Z",
     "lastChanged": "2026-12-15T20:47:45.275Z",
     "how": "reader",
-    "lastError": "fetch failed"
+    "lastError": "The operation was aborted due to timeout"
   },
   "xingchen-coding": {
     "hash": "4ff258ebb7eafbb9d2666ef1d94a5b1389fd16a3",
     "chars": 16061,
     "dealHash": "d601bb9d9042b3fcd33ed076e145dfc5d9f2fc73",
-    "stuck": 12,
-    "lastChecked": "2026-12-16T21:57:55.726Z",
+    "stuck": 13,
+    "lastChecked": "2026-12-18T06:59:23.345Z",
     "lastChanged": "2026-12-01T04:07:05.259Z",
     "how": "fetch"
   }
