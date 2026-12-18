@@ -13,8 +13,8 @@
     "hash": "f66e261904fca6e0f0ce0beb87cdb212d357af2b",
     "chars": 3020,
     "dealHash": "3ff922c5da36c30ee3284f12e54088fbd713ddce",
-    "stuck": 1,
-    "lastChecked": "2026-12-18T06:55:17.563Z",
+    "stuck": 2,
+    "lastChecked": "2026-12-18T14:12:15.496Z",
     "lastChanged": "2026-12-17T14:35:02.771Z",
     "how": "browser"
   },
@@ -22,8 +22,8 @@
     "hash": "247c8c434421377044b5369c98cf1d0940d10ad9",
     "chars": 2798,
     "dealHash": "498d4c195230eb49e6fd66518c38df95c7fae4e9",
-    "stuck": 4,
-    "lastChecked": "2026-12-18T06:55:31.784Z",
+    "stuck": 5,
+    "lastChecked": "2026-12-18T14:12:32.659Z",
     "lastChanged": "2026-12-16T12:42:09.155Z",
     "how": "browser"
   },
@@ -34,20 +34,20 @@
     "how": "browser"
   },
   "kimi-coding": {
-    "hash": "30bec1b27afc7556ae2f8925adc685dabbb0c490",
-    "chars": 1235,
+    "hash": "90fc57375182c0cae611e4d46c9dd3c00d33d88a",
+    "chars": 1231,
     "dealHash": "1cf722db7352a9355d5abfe99e434e760266a5b1",
-    "stuck": 12,
-    "lastChecked": "2026-12-18T06:55:42.757Z",
-    "lastChanged": "2026-12-09T13:06:53.249Z",
+    "stuck": 0,
+    "lastChecked": "2026-12-18T14:12:45.069Z",
+    "lastChanged": "2026-12-18T14:12:45.069Z",
     "how": "browser"
   },
   "dumate-home": {
     "hash": "a4536b4091f9c4ba1bc32b1903fb718e438c3a8d",
     "chars": 3406,
     "dealHash": "8a6c9af1871b49bf7c8f8721f985c57aa3bb9d26",
-    "stuck": 0,
-    "lastChecked": "2026-12-18T06:55:55.442Z",
+    "stuck": 1,
+    "lastChecked": "2026-12-18T14:13:00.643Z",
     "lastChanged": "2026-12-18T06:55:55.442Z",
     "how": "browser"
   },
@@ -150,8 +150,8 @@
     "hash": "2c946b5d670b4a33ed515065e6df4d8640489d4b",
     "chars": 3587,
     "dealHash": "d0cb8d48c4565b6209eda28086a26db362e73697",
-    "stuck": 6,
-    "lastChecked": "2026-12-18T06:53:17.299Z",
+    "stuck": 7,
+    "lastChecked": "2026-12-18T14:11:01.050Z",
     "lastChanged": "2026-12-14T15:58:01.581Z",
     "how": "browser"
   },
@@ -257,7 +257,7 @@
     "lastChecked": "2026-12-16T12:44:18.893Z",
     "lastChanged": "2026-12-15T20:47:45.275Z",
     "how": "reader",
-    "lastError": "The operation was aborted due to timeout"
+    "lastError": "fetch failed"
   },
   "xingchen-coding": {
     "hash": "4ff258ebb7eafbb9d2666ef1d94a5b1389fd16a3",
