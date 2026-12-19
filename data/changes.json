@@ -1,5 +1,55 @@
 [
   {
+    "time": "2026-12-19T17:45:43.776Z",
+    "source": "trae-pricing",
+    "product": "trae",
+    "url": "https://www.trae.cn/pricing",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "定价 | TRAE - The Real AI Engineer",
+    "excerpt": "定价 | TRAE - The Real AI Engineer 产品 企业版 定价 文档 更新日志 社区 New 高校大赛 Hot 登录 下载中心 个人方案与定价 企业版选型与咨询， 前往火山引擎 ↗ 免费 Free ¥ 0 每月 500 积分 所有功能均可免费使用 支持 2 个云端任务同时执行 免费使用 会员 Lite 首月优惠 低至"
+  },
+  {
+    "time": "2026-12-19T17:46:08.269Z",
+    "source": "trae-events-fission",
+    "product": "trae",
+    "url": "https://www.trae.cn/events/code-fission",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "TRAE 邀请好友 | TRAE - The Real AI Engineer",
+    "excerpt": "TRAE 邀请好友 | TRAE - The Real AI Engineer 邀请好友奖励活动，将于12/22 21:00结束，结束时尚未邀请成功的用户，无法获得对应奖励。 登录以邀请 邀好友体验 TRAE 最高得 3500 积分 + 2 张肯德基汉堡券 我在用 TRAE AI 编程工具，搞定各类任务，通过我的分享链接注册并登录桌面端，"
+  },
+  {
+    "time": "2026-12-19T17:48:01.484Z",
+    "source": "trae-work-gift",
+    "product": "trae",
+    "url": "https://www.trae.cn/trae-work-gift",
+    "kind": "page-update",
+    "how": "fetch",
+    "pageTitle": "TraeWork 桌面端专属加码礼 | TRAE - The Real AI Engineer",
+    "excerpt": "TraeWork 桌面端专属加码礼 | TRAE - The Real AI Engineer 活动规则 100%有礼 · 限时定邀 解锁专业办公生产力 TraeWork 桌面端专属加码礼 TraeWork 为你准备了一份桌面端专属加码礼。 立即查看，解锁属于你的权益！ 请于 TraeWork 桌面端领取 限客户端参与，活动链接转发无效"
+  },
+  {
+    "time": "2026-12-19T17:50:36.337Z",
+    "source": "-",
+    "product": "-",
+    "url": "",
+    "kind": "crawl-report",
+    "how": "-",
+    "pageTitle": "核对 5 源 · 失败 0 · LLM 已配置",
+    "excerpt": "页面变更 3 处 · 触发提取 3 页 · 自动收录 1 条 · 移除 0 条 · 降级告警 0 个（无）"
+  },
+  {
+    "time": "2026-12-19T17:49:48.703Z",
+    "source": "trae-events-fission",
+    "product": "trae",
+    "url": "https://www.trae.cn/events/code-fission",
+    "kind": "auto-promo",
+    "how": "llm",
+    "pageTitle": "自动收录 1 条新活动",
+    "excerpt": "邀请好友奖励活动"
+  },
+  {
     "time": "2026-12-19T13:32:27.770Z",
     "source": "modelscope-home",
     "product": "modelscope",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-19",
   "policy": "只监控国内计费版本（人民币/国内支付）。中国团队但仅提供海外计费的产品标记为 market=intl，收录展示但不算国内优惠，不做监控。",
   "products": [
     {
@@ -463,6 +463,16 @@
           "endsAt": null,
           "source": "https://www.trae.cn/trae-work-gift",
           "firstSeen": "2026-09-27",
+          "auto": "llm"
+        },
+        {
+          "title": "邀请好友奖励活动",
+          "detail": "邀好友体验TRAE最高得3500积分+2张肯德基汉堡券，新用户登录桌面端双方各得500积分，邀满3人/5人再加赠500积分，5人封顶",
+          "window": "",
+          "endsAt": "2026-12-22",
+          "timeHint": "活动将于12/22 21:00结束",
+          "source": "https://www.trae.cn/events/code-fission",
+          "firstSeen": "2026-12-19",
           "auto": "llm"
         }
       ],

@@ -1,13 +1,12 @@
 {
   "trae-pricing": {
-    "hash": "32ca82a9bcd49c5b1c4ae43bb33164ddb44fc03b",
-    "chars": 1530,
-    "dealHash": "c8b775c7dc0423392bff85d419155fe12e22b959",
+    "hash": "0c8b17b85a26301339fa45be39208446bb7d302f",
+    "chars": 1527,
+    "dealHash": "7396dfd0d4eb878216b676ffc5a48f5d7edf8f97",
     "stuck": 0,
-    "lastChecked": "2026-12-11T16:44:41.402Z",
-    "lastChanged": "2026-12-11T16:44:41.402Z",
-    "how": "browser",
-    "lastError": "内容过短（13 字符，疑似空页/需登录），已跳过，未写基线"
+    "lastChecked": "2026-12-19T17:45:43.777Z",
+    "lastChanged": "2026-12-19T17:45:43.777Z",
+    "how": "browser"
   },
   "workbuddy-pricing": {
     "hash": "f66e261904fca6e0f0ce0beb87cdb212d357af2b",
@@ -183,44 +182,40 @@
     "how": "reader"
   },
   "trae-events-fission": {
-    "hash": "18a43f4ab977fb5c74de77322cada3ef39f4a7b5",
-    "chars": 946,
-    "dealHash": "9658af750cf05d2e56a1ae9a1742c9d5dc6c9d41",
+    "hash": "d4448faf3b3abb6aebf9f5e37ffe83c39494df54",
+    "chars": 994,
+    "dealHash": "cc6c5f5eedd97a994d8cac9165286860ad982dfd",
     "stuck": 0,
-    "lastChecked": "2026-12-11T16:44:51.682Z",
-    "lastChanged": "2026-12-11T16:44:51.682Z",
-    "how": "browser",
-    "lastError": "内容过短（13 字符，疑似空页/需登录），已跳过，未写基线"
+    "lastChecked": "2026-12-19T17:46:08.269Z",
+    "lastChanged": "2026-12-19T17:46:08.269Z",
+    "how": "browser"
   },
   "trae-work-offer": {
     "hash": "42069d882ccb9697b2e05c88762685dbe54649c6",
     "chars": 355,
     "dealHash": "42069d882ccb9697b2e05c88762685dbe54649c6",
-    "stuck": 0,
-    "lastChecked": "2026-12-11T16:45:05.017Z",
+    "stuck": 1,
+    "lastChecked": "2026-12-19T17:46:22.410Z",
     "lastChanged": "2026-12-11T16:45:05.017Z",
-    "how": "browser",
-    "lastError": "内容过短（13 字符，疑似空页/需登录），已跳过，未写基线"
+    "how": "browser"
   },
   "trae-student": {
-    "hash": "128bb26a806cedb9b9094bc9c8f5a3fe7714c238",
-    "chars": 1043,
+    "hash": "0c7031b5eb744f1904966e4cac72fea087bdb590",
+    "chars": 1068,
     "dealHash": "e413862d0f1478d547bc345b69784cabaa0a74f8",
     "stuck": 0,
-    "lastChecked": "2026-12-11T16:45:15.387Z",
-    "lastChanged": "2026-12-11T16:45:15.387Z",
-    "how": "fetch",
-    "lastError": "内容过短（13 字符，疑似空页/需登录），已跳过，未写基线"
+    "lastChecked": "2026-12-19T17:47:13.209Z",
+    "lastChanged": "2026-12-19T17:47:13.209Z",
+    "how": "fetch"
   },
   "trae-work-gift": {
-    "hash": "e2c37a604d0a5c68a306fce6160f3d17446ca27c",
-    "chars": 194,
-    "dealHash": "96567f060ac0a6729fd0c2dff89b1c64f0091b60",
+    "hash": "dd7f84b025cc3a05a692f5b40cbcfc4e875093b0",
+    "chars": 197,
+    "dealHash": "cd4467665522ff7045608055d233fb5965fafdc8",
     "stuck": 0,
-    "lastChecked": "2026-12-11T16:46:13.224Z",
-    "lastChanged": "2026-12-11T16:46:13.224Z",
-    "how": "browser",
-    "lastError": "内容过短（13 字符，疑似空页/需登录），已跳过，未写基线"
+    "lastChecked": "2026-12-19T17:48:01.484Z",
+    "lastChanged": "2026-12-19T17:48:01.484Z",
+    "how": "fetch"
   },
   "huawei-bbs-community": {
     "hash": "f113b9acf62434f5408df28eca432c463b343766",
