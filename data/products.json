@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "policy": "只监控国内计费版本（人民币/国内支付）。中国团队但仅提供海外计费的产品标记为 market=intl，收录展示但不算国内优惠，不做监控。",
   "products": [
     {
@@ -1212,6 +1212,26 @@
           "endsAt": null,
           "source": "https://modelscope.cn",
           "firstSeen": "2026-11-26",
+          "auto": "llm"
+        },
+        {
+          "title": "免费实例选择",
+          "detail": "提供多种免费算力实例选择",
+          "window": "",
+          "endsAt": null,
+          "source": "https://modelscope.cn",
+          "firstSeen": "2026-12-21",
+          "auto": "llm"
+        },
+        {
+          "title": "限时免费 GPU 算力",
+          "detail": "提供免费GPU算力体验",
+          "window": "",
+          "endsAt": null,
+          "endsUnknown": true,
+          "timeHint": "限时免费 GPU 算力",
+          "source": "https://modelscope.cn",
+          "firstSeen": "2026-12-21",
           "auto": "llm"
         }
       ],
