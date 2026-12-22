@@ -13,18 +13,18 @@
     "hash": "eb6432d424d6dc29f4d43affb776b65e9c97d580",
     "chars": 3200,
     "dealHash": "2a3473a7181712dd090721216cb28f53f4c307d5",
-    "stuck": 0,
-    "lastChecked": "2026-12-21T21:48:14.818Z",
+    "stuck": 1,
+    "lastChecked": "2026-12-22T07:43:43.798Z",
     "lastChanged": "2026-12-21T21:48:14.818Z",
     "how": "browser"
   },
   "minimax-token-plan": {
-    "hash": "247c8c434421377044b5369c98cf1d0940d10ad9",
-    "chars": 2798,
+    "hash": "22f48359a70e3799088169723d1f118cf593317b",
+    "chars": 2869,
     "dealHash": "498d4c195230eb49e6fd66518c38df95c7fae4e9",
-    "stuck": 11,
-    "lastChecked": "2026-12-21T21:48:30.510Z",
-    "lastChanged": "2026-12-16T12:42:09.155Z",
+    "stuck": 0,
+    "lastChecked": "2026-12-22T07:43:58.276Z",
+    "lastChanged": "2026-12-22T07:43:58.276Z",
     "how": "browser"
   },
   "zai-subscribe": {
@@ -34,20 +34,20 @@
     "how": "browser"
   },
   "kimi-coding": {
-    "hash": "9ffec3a7e0cb64709b4e2611001f887ea8185a52",
-    "chars": 1192,
+    "hash": "083d5888893d3a30af571b515d9fc0921137ccef",
+    "chars": 1194,
     "dealHash": "92174d6b7e8b917e8f82e2c43a278cc8da426811",
     "stuck": 0,
-    "lastChecked": "2026-12-21T21:48:42.870Z",
-    "lastChanged": "2026-12-21T21:48:42.870Z",
+    "lastChecked": "2026-12-22T07:44:09.569Z",
+    "lastChanged": "2026-12-22T07:44:09.569Z",
     "how": "browser"
   },
   "dumate-home": {
     "hash": "e55ecc9c2598145adba2b198d8642dc4d9a9fa18",
     "chars": 3403,
     "dealHash": "0c272b09b0a4d2c3a82c9f40bc65650808387fad",
-    "stuck": 1,
-    "lastChecked": "2026-12-21T21:49:00.279Z",
+    "stuck": 2,
+    "lastChecked": "2026-12-22T07:44:22.547Z",
     "lastChanged": "2026-12-21T07:34:07.086Z",
     "how": "fetch"
   },
@@ -150,8 +150,8 @@
     "hash": "2c946b5d670b4a33ed515065e6df4d8640489d4b",
     "chars": 3587,
     "dealHash": "d0cb8d48c4565b6209eda28086a26db362e73697",
-    "stuck": 13,
-    "lastChecked": "2026-12-21T21:46:17.394Z",
+    "stuck": 14,
+    "lastChecked": "2026-12-22T07:42:20.222Z",
     "lastChanged": "2026-12-14T15:58:01.581Z",
     "how": "browser"
   },
