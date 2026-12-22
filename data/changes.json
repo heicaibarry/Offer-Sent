@@ -1,5 +1,35 @@
 [
   {
+    "time": "2026-12-22T20:01:43.105Z",
+    "source": "dumate-home",
+    "product": "dumate",
+    "url": "https://www.dumate.cn/",
+    "kind": "page-update",
+    "how": "fetch",
+    "pageTitle": "百度搭子DuMate，强大的AI助手。你说需求，它来执行，跨应用、跨文件，复杂任务一句话搞定。让办公更高效",
+    "excerpt": "百度搭子DuMate，强大的AI助手。你说需求，它来执行，跨应用、跨文件，复杂任务一句话搞定。让办公更高效 计划 专属定制，释放专业能力与品牌优势 了解MATE+计划 个人版 企业版 定价 生态与合作 MATE+招募 开发与使用 实践案例 免费下载 macOS (M系列芯片) Windows (win10及以上) Linux (Ubunt"
+  },
+  {
+    "time": "2026-12-22T20:02:43.284Z",
+    "source": "volcengine-agent-plan",
+    "product": "volcengine-ark",
+    "url": "https://www.volcengine.com/docs/82379/2525063",
+    "kind": "page-update",
+    "how": "fetch",
+    "pageTitle": "Agent Plan Small & Medium 套餐 2.5 折普惠活动 - 火山方舟 - 火山引擎",
+    "excerpt": "Agent Plan Small & Medium 套餐 2.5 折普惠活动 - 火山方舟 - 火山引擎 文档中心 登录 注册 火山方舟 文档指南 Managed Agents 订阅 [Agent/Coding Plan] API参考 资源 AI 套件 火山方舟 火山方舟 订阅 [Agent/Coding Plan] 请输入 Agent"
+  },
+  {
+    "time": "2026-12-22T20:05:51.064Z",
+    "source": "-",
+    "product": "-",
+    "url": "",
+    "kind": "crawl-report",
+    "how": "-",
+    "pageTitle": "核对 16 源 · 失败 5 · LLM 已配置",
+    "excerpt": "页面变更 2 处 · 触发提取 3 页 · 自动收录 0 条 · 移除 0 条 · 降级告警 0 个（无）"
+  },
+  {
     "time": "2026-12-22T07:43:58.276Z",
     "source": "minimax-token-plan",
     "product": "minimax-token-plan",
