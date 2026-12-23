@@ -13,18 +13,18 @@
     "hash": "eb6432d424d6dc29f4d43affb776b65e9c97d580",
     "chars": 3200,
     "dealHash": "2a3473a7181712dd090721216cb28f53f4c307d5",
-    "stuck": 3,
-    "lastChecked": "2026-12-23T07:32:54.556Z",
+    "stuck": 4,
+    "lastChecked": "2026-12-23T15:08:35.652Z",
     "lastChanged": "2026-12-21T21:48:14.818Z",
     "how": "browser"
   },
   "minimax-token-plan": {
-    "hash": "22f48359a70e3799088169723d1f118cf593317b",
-    "chars": 2869,
+    "hash": "652ae9066da2c55bc75af700dcf5841fcc1b415b",
+    "chars": 2860,
     "dealHash": "498d4c195230eb49e6fd66518c38df95c7fae4e9",
-    "stuck": 2,
-    "lastChecked": "2026-12-23T07:33:10.236Z",
-    "lastChanged": "2026-12-22T07:43:58.276Z",
+    "stuck": 0,
+    "lastChecked": "2026-12-23T15:08:57.911Z",
+    "lastChanged": "2026-12-23T15:08:57.911Z",
     "how": "browser"
   },
   "zai-subscribe": {
@@ -37,8 +37,8 @@
     "hash": "083d5888893d3a30af571b515d9fc0921137ccef",
     "chars": 1194,
     "dealHash": "92174d6b7e8b917e8f82e2c43a278cc8da426811",
-    "stuck": 2,
-    "lastChecked": "2026-12-23T07:33:53.017Z",
+    "stuck": 3,
+    "lastChecked": "2026-12-23T15:09:10.558Z",
     "lastChanged": "2026-12-22T07:44:09.569Z",
     "how": "browser"
   },
@@ -46,8 +46,8 @@
     "hash": "95a41a5771b31ce6e84c6cc8405c2656686afd2b",
     "chars": 3395,
     "dealHash": "34f1894bec1e2645bdb3233b878faa9e6aeae532",
-    "stuck": 1,
-    "lastChecked": "2026-12-23T07:34:11.041Z",
+    "stuck": 2,
+    "lastChecked": "2026-12-23T15:09:30.394Z",
     "lastChanged": "2026-12-22T20:01:43.105Z",
     "how": "fetch"
   },
@@ -55,8 +55,8 @@
     "hash": "d2463b23a9e58472cec28da9941212b5aeffcf30",
     "chars": 3329,
     "dealHash": "7116b76bdba66833a643c556547c946d509edc14",
-    "stuck": 1,
-    "lastChecked": "2026-12-22T20:01:56.854Z",
+    "stuck": 2,
+    "lastChecked": "2026-12-23T15:09:44.557Z",
     "lastChanged": "2026-12-21T21:49:12.015Z",
     "how": "browser"
   },
@@ -150,8 +150,8 @@
     "hash": "2c946b5d670b4a33ed515065e6df4d8640489d4b",
     "chars": 3587,
     "dealHash": "d0cb8d48c4565b6209eda28086a26db362e73697",
-    "stuck": 16,
-    "lastChecked": "2026-12-23T07:31:19.220Z",
+    "stuck": 17,
+    "lastChecked": "2026-12-23T15:06:36.463Z",
     "lastChanged": "2026-12-14T15:58:01.581Z",
     "how": "browser"
   },
@@ -159,8 +159,8 @@
     "hash": "40389678fb95dc37e870b470f80d76b5c10485bc",
     "chars": 3184,
     "dealHash": "bd99282c9015faa0a5cb1d5e11f25518cff46915",
-    "stuck": 9,
-    "lastChecked": "2026-12-22T20:02:08.103Z",
+    "stuck": 10,
+    "lastChecked": "2026-12-23T15:10:25.013Z",
     "lastChanged": "2026-12-14T16:01:34.229Z",
     "how": "browser"
   },
@@ -168,8 +168,8 @@
     "hash": "e4e8ee34122aef10fee50fafbf013c19620fd8d3",
     "chars": 3300,
     "dealHash": "421109e53b4f269f031b4c3740a152ecc7c66cf4",
-    "stuck": 23,
-    "lastChecked": "2026-12-22T19:58:56.912Z",
+    "stuck": 24,
+    "lastChecked": "2026-12-23T15:06:56.755Z",
     "lastChanged": "2026-12-03T09:16:28.098Z",
     "how": "browser"
   },
@@ -223,20 +223,20 @@
     "lastError": "内容过短（13 字符，疑似空页/需登录），已跳过，未写基线"
   },
   "huawei-bbs-community": {
-    "hash": "5f427122652d8f653f4e4e4b1938b361be2c229c",
+    "hash": "def350bc4d2ab95ea271bf12712dff9bb0088f51",
     "chars": 5465,
     "dealHash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
     "stuck": 0,
-    "lastChecked": "2026-12-22T20:00:19.429Z",
-    "lastChanged": "2026-12-22T20:00:19.429Z",
+    "lastChecked": "2026-12-23T15:08:21.300Z",
+    "lastChanged": "2026-12-23T15:08:21.300Z",
     "how": "reader"
   },
   "xiaomi-mimo": {
     "hash": "6987d748dd999a90865a55d26bca16362a661e29",
     "chars": 5750,
     "dealHash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-    "stuck": 39,
-    "lastChecked": "2026-12-22T20:02:19.093Z",
+    "stuck": 40,
+    "lastChecked": "2026-12-23T15:10:35.367Z",
     "lastChanged": "2026-11-20T03:16:36.567Z",
     "how": "browser"
   },
@@ -256,7 +256,8 @@
     "stuck": 0,
     "lastChecked": "2026-12-22T20:02:43.284Z",
     "lastChanged": "2026-12-22T20:02:43.284Z",
-    "how": "fetch"
+    "how": "fetch",
+    "lastError": "fetch failed"
   },
   "xingchen-coding": {
     "hash": "4ff258ebb7eafbb9d2666ef1d94a5b1389fd16a3",
