@@ -1,5 +1,35 @@
 [
   {
+    "time": "2026-12-24T07:39:54.973Z",
+    "source": "kimi-coding",
+    "product": "kimi-code",
+    "url": "https://www.kimi.com/coding",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "Kimi Code —— 搭载 Kimi K3.2 Flash 的 AI 编程 Agent，覆盖 CLI、VS Code 插件和桌面客户端",
+    "excerpt": "Kimi Code —— 搭载 Kimi K3.2 Flash 的 AI 编程 Agent，覆盖 CLI、VS Code 插件和桌面客户端 Kimi Code 会员权益 文档 控制台 登录 Kimi K3.2 Flash 已上线！平衡速度、成本和性能，在编程、推理和 Agent 任务中均有不错表现 前往了解 Kimi Code Kimi"
+  },
+  {
+    "time": "2026-12-24T07:43:16.529Z",
+    "source": "modelscope-home",
+    "product": "modelscope",
+    "url": "https://modelscope.cn",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "ModelScope 魔搭社区",
+    "excerpt": "ModelScope 魔搭社区 首页 模型库 数据集 创空间 开发者实践 社区 智能工坊 实验场 AIGC 专区 热门搜索 Notebook Qwen4-35B-A3B qwen indextts2 Qwen4 deepseek krea2 api minimax h3 tts 登录 / 注册 魔搭社区 - 拓展开源边界 打造开源AI底座"
+  },
+  {
+    "time": "2026-12-24T07:46:45.873Z",
+    "source": "-",
+    "product": "-",
+    "url": "",
+    "kind": "crawl-report",
+    "how": "-",
+    "pageTitle": "核对 25 源 · 失败 5 · LLM 已配置",
+    "excerpt": "页面变更 2 处 · 触发提取 4 页 · 自动收录 0 条 · 移除 0 条 · 降级告警 0 个（无）"
+  },
+  {
     "time": "2026-12-23T15:10:54.181Z",
     "source": "-",
     "product": "-",
