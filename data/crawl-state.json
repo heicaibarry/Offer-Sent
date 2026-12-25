@@ -13,8 +13,8 @@
     "hash": "eb6432d424d6dc29f4d43affb776b65e9c97d580",
     "chars": 3200,
     "dealHash": "2a3473a7181712dd090721216cb28f53f4c307d5",
-    "stuck": 7,
-    "lastChecked": "2026-12-25T07:52:23.928Z",
+    "stuck": 8,
+    "lastChecked": "2026-12-25T19:25:30.586Z",
     "lastChanged": "2026-12-21T21:48:14.818Z",
     "how": "browser"
   },
@@ -22,8 +22,8 @@
     "hash": "652ae9066da2c55bc75af700dcf5841fcc1b415b",
     "chars": 2860,
     "dealHash": "498d4c195230eb49e6fd66518c38df95c7fae4e9",
-    "stuck": 3,
-    "lastChecked": "2026-12-25T07:52:38.963Z",
+    "stuck": 4,
+    "lastChecked": "2026-12-25T19:25:44.164Z",
     "lastChanged": "2026-12-23T15:08:57.911Z",
     "how": "browser"
   },
@@ -37,19 +37,19 @@
     "hash": "ac57d18612c154ddc673b8f7396e4f6b19b61949",
     "chars": 1189,
     "dealHash": "92174d6b7e8b917e8f82e2c43a278cc8da426811",
-    "stuck": 2,
-    "lastChecked": "2026-12-25T07:52:51.305Z",
+    "stuck": 3,
+    "lastChecked": "2026-12-25T19:25:54.475Z",
     "lastChanged": "2026-12-24T07:39:54.973Z",
     "how": "browser"
   },
   "dumate-home": {
-    "hash": "67d40d75f08eb8df8189a84d90ed2c8557e5dcc5",
-    "chars": 3386,
-    "dealHash": "7399b38d7db7327a1034a0832efe28c06455a494",
-    "stuck": 2,
-    "lastChecked": "2026-12-25T07:53:06.568Z",
-    "lastChanged": "2026-12-24T07:40:11.620Z",
-    "how": "fetch"
+    "hash": "6a7f51c71147b5d7c6f47590c9c563256b4f5030",
+    "chars": 3394,
+    "dealHash": "9fd5efdbdf791401a20ce4964738845b2dd4d61a",
+    "stuck": 0,
+    "lastChecked": "2026-12-25T19:26:19.345Z",
+    "lastChanged": "2026-12-25T19:26:19.345Z",
+    "how": "browser"
   },
   "codebuddy-pricing": {
     "hash": "e5146ca09e76aae0fd71e87d57f81a2773776930",
@@ -150,8 +150,8 @@
     "hash": "2c946b5d670b4a33ed515065e6df4d8640489d4b",
     "chars": 3587,
     "dealHash": "d0cb8d48c4565b6209eda28086a26db362e73697",
-    "stuck": 20,
-    "lastChecked": "2026-12-25T07:50:03.353Z",
+    "stuck": 21,
+    "lastChecked": "2026-12-25T19:24:13.876Z",
     "lastChanged": "2026-12-14T15:58:01.581Z",
     "how": "browser"
   },
@@ -253,11 +253,10 @@
     "hash": "d76d2efdb4bc663d6a79486ba021b0b2dfb09fab",
     "chars": 2826,
     "dealHash": "22cca6ed753ee811d7535fe80e1c60fd973f1b42",
-    "stuck": 1,
-    "lastChecked": "2026-12-24T07:43:52.437Z",
+    "stuck": 2,
+    "lastChecked": "2026-12-25T19:26:33.181Z",
     "lastChanged": "2026-12-22T20:02:43.284Z",
-    "how": "fetch",
-    "lastError": "fetch failed"
+    "how": "fetch"
   },
   "xingchen-coding": {
     "hash": "4ff258ebb7eafbb9d2666ef1d94a5b1389fd16a3",
