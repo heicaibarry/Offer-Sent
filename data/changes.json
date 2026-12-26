@@ -1,5 +1,55 @@
 [
   {
+    "time": "2026-12-26T14:27:11.714Z",
+    "source": "qwen-code-docs",
+    "product": "qwen-code",
+    "url": "https://qwenlm.github.io/qwen-code-docs/",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "Qwen",
+    "excerpt": "Qwen Qwen 更多 简体中文 下载 使用 Qwen Qwen Code 面向复杂任务的开源 Harness 支持多种模型，连接工具与执行环境。 从理解代码到修改与验证，在终端和自动化流程中完成开发任务。 选择 Qwen Code 版本 Main 0.32.0 稳定版 日常开发，推荐使用 Preview 1.0 预览版 抢先体验新功能"
+  },
+  {
+    "time": "2026-12-26T14:27:54.476Z",
+    "source": "deepseek-pricing",
+    "product": "deepseek",
+    "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing",
+    "kind": "page-update",
+    "how": "fetch",
+    "pageTitle": "模型 & 价格 | DeepSeek API Docs",
+    "excerpt": "模型 & 价格 | DeepSeek API Docs 跳到主要内容 Search API 现已支持图片搜索：支持以文搜图、以图搜图， 点击查看使用指南 DeepSeek API 文档 更多资源 实用集成 API 服务状态 常见问题 中文（中国） English 中文（中国） 开放平台 EN 快速开始 API 指南 API 文档 新闻 更"
+  },
+  {
+    "time": "2026-12-26T14:29:55.222Z",
+    "source": "modelscope-home",
+    "product": "modelscope",
+    "url": "https://modelscope.cn",
+    "kind": "page-update",
+    "how": "browser",
+    "pageTitle": "ModelScope 魔搭社区",
+    "excerpt": "ModelScope 魔搭社区 首页 模型库 数据集 创空间 开发者实践 社区 智能工坊 实验场 AIGC 专区 热门搜索 Notebook Qwen4-35B-A3B indextts2 qwen Qwen4 Krea2 minimax h3 DeepSeek APⅰ Amd 登录 / 注册 魔搭社区 - 拓展开源边界 打造开源AI底座"
+  },
+  {
+    "time": "2026-12-26T14:29:59.257Z",
+    "source": "bailian-token-plan",
+    "product": "bailian-token-plan",
+    "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
+    "kind": "page-update",
+    "how": "fetch",
+    "pageTitle": "Token Plan 个人版订阅与权益-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+    "excerpt": "Token Plan 个人版订阅与权益-大模型服务平台百炼(Model Studio)-阿里云帮助中心 大模型 产品 解决方案 权益 定价 AI 应用市场 伙伴 服务 了解阿里云 查看 \"\" 全部搜索结果 AI 助理 文档 备案 控制台 官方文档 Token Plan 模型 智能体 模型 API 智能体 API CLI 动态与公告 首页"
+  },
+  {
+    "time": "2026-12-26T14:35:48.833Z",
+    "source": "-",
+    "product": "-",
+    "url": "",
+    "kind": "crawl-report",
+    "how": "-",
+    "pageTitle": "核对 19 源 · 失败 5 · LLM 已配置",
+    "excerpt": "页面变更 4 处 · 触发提取 7 页 · 自动收录 0 条 · 移除 0 条 · 降级告警 0 个（无）"
+  },
+  {
     "time": "2026-12-26T07:36:37.730Z",
     "source": "-",
     "product": "-",
