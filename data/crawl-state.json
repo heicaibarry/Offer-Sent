@@ -13,18 +13,18 @@
     "hash": "eb6432d424d6dc29f4d43affb776b65e9c97d580",
     "chars": 3200,
     "dealHash": "2a3473a7181712dd090721216cb28f53f4c307d5",
-    "stuck": 16,
-    "lastChecked": "2026-12-29T20:56:26.365Z",
+    "stuck": 17,
+    "lastChecked": "2026-12-30T08:11:09.767Z",
     "lastChanged": "2026-12-21T21:48:14.818Z",
     "how": "browser"
   },
   "minimax-token-plan": {
-    "hash": "3736a377ac298cb59d508c0311b44521ff6397f4",
-    "chars": 2849,
-    "dealHash": "498d4c195230eb49e6fd66518c38df95c7fae4e9",
+    "hash": "8e3f7162e57125f743f30e398a3ded61ebdda076",
+    "chars": 2882,
+    "dealHash": "3cd6f341a7e57b548360d5073f33550fd14c66ae",
     "stuck": 0,
-    "lastChecked": "2026-12-29T20:56:41.203Z",
-    "lastChanged": "2026-12-29T20:56:41.203Z",
+    "lastChecked": "2026-12-30T08:11:23.486Z",
+    "lastChanged": "2026-12-30T08:11:23.486Z",
     "how": "browser"
   },
   "zai-subscribe": {
@@ -37,8 +37,8 @@
     "hash": "ac57d18612c154ddc673b8f7396e4f6b19b61949",
     "chars": 1189,
     "dealHash": "92174d6b7e8b917e8f82e2c43a278cc8da426811",
-    "stuck": 11,
-    "lastChecked": "2026-12-29T20:56:52.463Z",
+    "stuck": 12,
+    "lastChecked": "2026-12-30T08:11:36.063Z",
     "lastChanged": "2026-12-24T07:39:54.973Z",
     "how": "browser"
   },
@@ -46,8 +46,8 @@
     "hash": "73f25aabddf62ac53bcb57494d5c1f3e21794d28",
     "chars": 3392,
     "dealHash": "cb4d1e3be39cf682a16977cf6cfd0dbc897096d1",
-    "stuck": 0,
-    "lastChecked": "2026-12-29T20:57:05.190Z",
+    "stuck": 1,
+    "lastChecked": "2026-12-30T08:11:47.542Z",
     "lastChanged": "2026-12-29T20:57:05.190Z",
     "how": "browser"
   },
@@ -67,39 +67,39 @@
     "how": "fetch"
   },
   "qwen-code-docs": {
-    "hash": "78780cc0ba358ff28f024fe192a1e60f2786be31",
+    "hash": "62960a56e71191ace25db7f42bf0330bc6121b11",
     "chars": 2150,
     "dealHash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
     "stuck": 0,
-    "lastChecked": "2026-12-28T23:31:18.440Z",
-    "lastChanged": "2026-12-28T23:31:18.440Z",
+    "lastChecked": "2026-12-30T08:12:26.675Z",
+    "lastChanged": "2026-12-30T08:12:26.675Z",
     "how": "browser"
   },
   "comate-home": {
     "hash": "c9e949e045edaf927e1f6124940f33fb7e5e9215",
     "chars": 2753,
     "dealHash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-    "stuck": 35,
-    "lastChecked": "2026-12-28T23:31:36.761Z",
+    "stuck": 36,
+    "lastChecked": "2026-12-30T08:12:39.022Z",
     "lastChanged": "2026-10-02T14:02:03.505Z",
     "how": "browser"
   },
   "deepseek-pricing": {
-    "hash": "c84bd5de47595bdc793c102f387c5db3536123c6",
-    "chars": 3788,
-    "dealHash": "009a82671594202ebc8a58d3a29d49e22eeae2ea",
-    "stuck": 1,
-    "lastChecked": "2026-12-28T23:31:41.280Z",
-    "lastChanged": "2026-12-27T14:47:30.689Z",
-    "how": "reader"
+    "hash": "f6a0f0effe2b05101eb8d8c9df5d36177b66c20b",
+    "chars": 2161,
+    "dealHash": "b5369a4f34ff54827111dbb493cd91a023b837f1",
+    "stuck": 0,
+    "lastChecked": "2026-12-30T08:12:43.643Z",
+    "lastChanged": "2026-12-30T08:12:43.643Z",
+    "how": "fetch"
   },
   "coze-home": {
-    "hash": "9881a850b591def8918bdda728dd34723cdefa43",
-    "chars": 628,
+    "hash": "b9722a1c5bbc792f22a15c83e3358d0b31d6340a",
+    "chars": 634,
     "dealHash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
     "stuck": 0,
-    "lastChecked": "2026-12-28T23:32:31.960Z",
-    "lastChanged": "2026-12-28T23:32:31.960Z",
+    "lastChecked": "2026-12-30T08:13:33.885Z",
+    "lastChanged": "2026-12-30T08:13:33.885Z",
     "how": "browser"
   },
   "manus-pricing": {
@@ -129,29 +129,29 @@
     "how": "fetch"
   },
   "siliconflow-pricing": {
-    "hash": "03e04c01b9549ddaca4fd551c6ef8ad791355799",
-    "chars": 5591,
+    "hash": "62b350e0d2ac3099da9d90dce960cc38b37f89c1",
+    "chars": 5607,
     "dealHash": "3da2dd412bc4f8502a8e52061dc09695682fe057",
     "stuck": 0,
-    "lastChecked": "2026-12-28T23:32:44.742Z",
-    "lastChanged": "2026-12-28T23:32:44.742Z",
+    "lastChecked": "2026-12-30T08:13:44.012Z",
+    "lastChanged": "2026-12-30T08:13:44.012Z",
     "how": "browser"
   },
   "modelscope-home": {
-    "hash": "2328af2392565c33b6eebe2ce2ca1f50e3901896",
-    "chars": 3470,
+    "hash": "0c92cb5778169940c0a9f8a401a941a6025d5c68",
+    "chars": 3453,
     "dealHash": "4e0b4785d63bb97f1d247e23b7ae480d1bdf27fc",
     "stuck": 0,
-    "lastChecked": "2026-12-28T23:33:00.647Z",
-    "lastChanged": "2026-12-28T23:33:00.647Z",
+    "lastChecked": "2026-12-30T08:13:59.822Z",
+    "lastChanged": "2026-12-30T08:13:59.822Z",
     "how": "browser"
   },
   "bigmodel-coding-plan": {
     "hash": "794e1078768f1d37f2350cfc800dff2fb2d65e9c",
     "chars": 3591,
     "dealHash": "ece0f78163c258194d3fc34158d999d1cc87654a",
-    "stuck": 2,
-    "lastChecked": "2026-12-29T20:54:26.203Z",
+    "stuck": 3,
+    "lastChecked": "2026-12-30T08:10:00.147Z",
     "lastChanged": "2026-12-28T23:27:46.637Z",
     "how": "browser"
   },
@@ -174,13 +174,13 @@
     "how": "browser"
   },
   "huawei-codearts-offers": {
-    "hash": "65fb3d47d4d23330242dce184de98b3d99645fe0",
-    "chars": 14438,
-    "dealHash": "5a119a5d25e9ace02f3c9ac47153af3056f614bf",
+    "hash": "bbd8802bf9f643d7c379b3ce4531cf43707e1d70",
+    "chars": 1477,
+    "dealHash": "bbd8802bf9f643d7c379b3ce4531cf43707e1d70",
     "stuck": 0,
-    "lastChecked": "2026-12-28T23:28:23.761Z",
-    "lastChanged": "2026-12-28T23:28:23.761Z",
-    "how": "reader"
+    "lastChecked": "2026-12-30T08:10:04.202Z",
+    "lastChanged": "2026-12-30T08:10:04.202Z",
+    "how": "fetch"
   },
   "trae-events-fission": {
     "hash": "d4448faf3b3abb6aebf9f5e37ffe83c39494df54",
@@ -241,13 +241,13 @@
     "how": "browser"
   },
   "bailian-token-plan": {
-    "hash": "871863745ca8ba1f225ca4ff7e6a011030f18e70",
-    "chars": 5553,
-    "dealHash": "45791737a896dccdccb539a4e717b5e6d12c92fd",
-    "stuck": 1,
-    "lastChecked": "2026-12-28T23:33:16.449Z",
-    "lastChanged": "2026-12-27T14:49:41.842Z",
-    "how": "reader"
+    "hash": "3a2cb8d013b68601765634bf2f76ec986139aa49",
+    "chars": 4553,
+    "dealHash": "ca8cb54ef5b77f5f5e6c8d20422646173e8a8f48",
+    "stuck": 0,
+    "lastChecked": "2026-12-30T08:14:04.478Z",
+    "lastChanged": "2026-12-30T08:14:04.478Z",
+    "how": "fetch"
   },
   "volcengine-agent-plan": {
     "hash": "8e80d4a976033523c9ecc52838a2c9e767b194f1",
@@ -262,8 +262,8 @@
     "hash": "4ff258ebb7eafbb9d2666ef1d94a5b1389fd16a3",
     "chars": 16061,
     "dealHash": "d601bb9d9042b3fcd33ed076e145dfc5d9f2fc73",
-    "stuck": 22,
-    "lastChecked": "2026-12-28T23:33:48.886Z",
+    "stuck": 23,
+    "lastChecked": "2026-12-30T08:14:10.161Z",
     "lastChanged": "2026-12-01T04:07:05.259Z",
     "how": "fetch"
   }
