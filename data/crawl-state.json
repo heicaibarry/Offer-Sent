@@ -13,8 +13,8 @@
     "hash": "4a766a71674305478d564c9378fe45f92300ae6f",
     "chars": 3453,
     "dealHash": "caf80cc1f0375a48c3088af29e64c4e77f933902",
-    "stuck": 2,
-    "lastChecked": "2027-01-01T21:00:12.183Z",
+    "stuck": 3,
+    "lastChecked": "2027-01-02T08:00:42.792Z",
     "lastChanged": "2026-12-31T20:40:21.776Z",
     "how": "browser"
   },
@@ -22,8 +22,8 @@
     "hash": "f81911a19329ed47a18688cd1a75b3d154fb5a6c",
     "chars": 2882,
     "dealHash": "3cd6f341a7e57b548360d5073f33550fd14c66ae",
-    "stuck": 2,
-    "lastChecked": "2027-01-01T21:00:25.595Z",
+    "stuck": 3,
+    "lastChecked": "2027-01-02T08:00:55.970Z",
     "lastChanged": "2026-12-31T20:40:36.393Z",
     "how": "browser"
   },
@@ -37,8 +37,8 @@
     "hash": "a78563baed8cec8457823b807224370166b7c962",
     "chars": 1189,
     "dealHash": "390657a87c11a65eef9e1ccff797ec8e915649f6",
-    "stuck": 2,
-    "lastChecked": "2027-01-01T21:01:16.377Z",
+    "stuck": 3,
+    "lastChecked": "2027-01-02T08:01:45.819Z",
     "lastChanged": "2026-12-31T20:40:47.426Z",
     "how": "browser"
   },
@@ -46,8 +46,8 @@
     "hash": "73f25aabddf62ac53bcb57494d5c1f3e21794d28",
     "chars": 3392,
     "dealHash": "cb4d1e3be39cf682a16977cf6cfd0dbc897096d1",
-    "stuck": 0,
-    "lastChecked": "2027-01-01T21:01:29.593Z",
+    "stuck": 1,
+    "lastChecked": "2027-01-02T08:01:58.116Z",
     "lastChanged": "2027-01-01T21:01:29.593Z",
     "how": "browser"
   },
@@ -147,12 +147,12 @@
     "how": "browser"
   },
   "bigmodel-coding-plan": {
-    "hash": "794e1078768f1d37f2350cfc800dff2fb2d65e9c",
-    "chars": 3591,
-    "dealHash": "ece0f78163c258194d3fc34158d999d1cc87654a",
-    "stuck": 8,
-    "lastChecked": "2027-01-01T20:58:23.125Z",
-    "lastChanged": "2026-12-28T23:27:46.637Z",
+    "hash": "6eec5871711ce7251438cc127c786969319bd8f7",
+    "chars": 3541,
+    "dealHash": "fc7b81e637e69c7194699fae297af7b04f54f515",
+    "stuck": 0,
+    "lastChecked": "2027-01-02T07:59:21.065Z",
+    "lastChanged": "2027-01-02T07:59:21.065Z",
     "how": "browser"
   },
   "qoder-cn-pricing": {
